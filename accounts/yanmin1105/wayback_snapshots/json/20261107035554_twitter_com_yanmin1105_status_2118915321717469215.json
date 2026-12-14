@@ -1,0 +1,202 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2118915321717469215",
+    "created_at": "2026-11-07T03:55:54.000Z",
+    "display_text_range": [
+      0,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T04:55:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118915321717469215"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2009715312070172672",
+          "start": 3,
+          "username": "QwQbkea0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118915321717469215",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2033
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118433244173709483",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @QwQbkea0: 女生就应该喜欢女生呀，性别不同怎么谈恋爱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2118915321717469215",
+        "created_at": "2026-11-07T03:55:54.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T04:55:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118915321717469215"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2009715312070172672",
+              "start": 3,
+              "username": "QwQbkea0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118915321717469215",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2033
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118433244173709483",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @QwQbkea0: 女生就应该喜欢女生呀，性别不同怎么谈恋爱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2009715312070172672",
+        "conversation_id": "2118433244173709483",
+        "created_at": "2026-11-05T20:00:18.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:00:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118433244173709483"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118433244173709483",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 263,
+          "impression_count": 125927,
+          "like_count": 8086,
+          "quote_count": 56,
+          "reply_count": 92,
+          "retweet_count": 2033
+        },
+        "reply_settings": "everyone",
+        "text": "女生就应该喜欢女生呀，性别不同怎么谈恋爱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2118915321717469215",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2791,
+          "following_count": 621,
+          "like_count": 4656,
+          "listed_count": 5,
+          "media_count": 237,
+          "tweet_count": 2019
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-09T19:54:13.000Z",
+        "description": "",
+        "id": "2009715312070172672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118433244173709483",
+        "name": "QwQ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117911254501138432/ywiWy9PT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 4,
+          "like_count": 26,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "QwQbkea0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110654436838363136"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2110654446527214028",
+    "created_at": "2026-10-15T08:50:08.000Z",
+    "display_text_range": [
+      0,
+      142
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T09:50:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110654446527214028"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FW0C84uDla",
+          "end": 166,
+          "expanded_url": "https://x.com/yanmin1105/status/2110654446527214028/photo/1",
+          "media_key": "3_2110654436838363136",
+          "start": 143,
+          "url": "https://t.co/FW0C84uDla"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110654446527214028",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110654436838363136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "正新鸡排点餐ing\n我:来一原味鸡排，加甘梅\n店员:好\n我:再来一地瓜丸，加甘梅，这个鸡米花不辣对吧\n店员:不辣的\n我:来一鸡米花，加甘梅，再来一烤肠，也加甘梅\n店员:烤肠也要甘梅的吗，孜然还要吗\n我:只要甘梅，不加孜然\n店员:好，这边扫码\n我（付款）:全都要甘梅的，使劲撒甘梅就行了\n（甘梅单推这一块）"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "正新鸡排点餐ing\n我:来一原味鸡排，加甘梅\n店员:好\n我:再来一地瓜丸，加甘梅，这个鸡米花不辣对吧\n店员:不辣的\n我:来一鸡米花，加甘梅，再来一烤肠，也加甘梅\n店员:烤肠也要甘梅的吗，孜然还要吗\n我:只要甘梅，不加孜然\n店员:好，这边扫码\n我（付款）:全都要甘梅的，使劲撒甘梅就行了 https://t.co/FW0C84uDla"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2110654436838363136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUqNBw9aUAAqM-x.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110654436838363136"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2110654446527214028",
+        "created_at": "2026-10-15T08:50:08.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T09:50:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110654446527214028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FW0C84uDla",
+              "end": 166,
+              "expanded_url": "https://x.com/yanmin1105/status/2110654446527214028/photo/1",
+              "media_key": "3_2110654436838363136",
+              "start": 143,
+              "url": "https://t.co/FW0C84uDla"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110654446527214028",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110654436838363136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "正新鸡排点餐ing\n我:来一原味鸡排，加甘梅\n店员:好\n我:再来一地瓜丸，加甘梅，这个鸡米花不辣对吧\n店员:不辣的\n我:来一鸡米花，加甘梅，再来一烤肠，也加甘梅\n店员:烤肠也要甘梅的吗，孜然还要吗\n我:只要甘梅，不加孜然\n店员:好，这边扫码\n我（付款）:全都要甘梅的，使劲撒甘梅就行了\n（甘梅单推这一块）"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "正新鸡排点餐ing\n我:来一原味鸡排，加甘梅\n店员:好\n我:再来一地瓜丸，加甘梅，这个鸡米花不辣对吧\n店员:不辣的\n我:来一鸡米花，加甘梅，再来一烤肠，也加甘梅\n店员:烤肠也要甘梅的吗，孜然还要吗\n我:只要甘梅，不加孜然\n店员:好，这边扫码\n我（付款）:全都要甘梅的，使劲撒甘梅就行了 https://t.co/FW0C84uDla"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2110654446527214028",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2606,
+          "following_count": 596,
+          "like_count": 4538,
+          "listed_count": 6,
+          "media_count": 214,
+          "tweet_count": 1886
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

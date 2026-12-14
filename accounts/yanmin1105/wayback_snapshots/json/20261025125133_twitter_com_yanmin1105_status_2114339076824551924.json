@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114318713319285039",
+    "created_at": "2026-10-25T12:51:33.000Z",
+    "display_text_range": [
+      15,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T13:51:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114339076824551924"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1933730177949052928",
+          "start": 0,
+          "username": "wei_xiao65473"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114339076824551924",
+    "in_reply_to_user_id": "1933730177949052928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114318713319285039",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wei_xiao65473 信银我五六月份开的时候也没传什么东西，就过了，现在二卡也下了，明天就寄到了，顺其自然"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114318695703154690",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeRps9akAIIgtB.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114318713319285039",
+        "created_at": "2026-10-25T12:51:33.000Z",
+        "display_text_range": [
+          15,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T13:51:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114339076824551924"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1933730177949052928",
+              "start": 0,
+              "username": "wei_xiao65473"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114339076824551924",
+        "in_reply_to_user_id": "1933730177949052928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114318713319285039",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wei_xiao65473 信银我五六月份开的时候也没传什么东西，就过了，现在二卡也下了，明天就寄到了，顺其自然"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114318695703154690"
+          ]
+        },
+        "author_id": "1933730177949052928",
+        "conversation_id": "2114318713319285039",
+        "created_at": "2026-10-25T11:30:38.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:30:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114318713319285039"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vxu3SE9Dtt",
+              "end": 40,
+              "expanded_url": "https://x.com/wei_xiao65473/status/2114318713319285039/photo/1",
+              "media_key": "3_2114318695703154690",
+              "start": 17,
+              "url": "https://t.co/vxu3SE9Dtt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114318713319285039",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114318695703154690"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 478,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这次能成功吗🥺\n信银国际 求求你 https://t.co/vxu3SE9Dtt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114339076824551924",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2639,
+          "following_count": 603,
+          "like_count": 4568,
+          "listed_count": 5,
+          "media_count": 219,
+          "tweet_count": 1927
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-14T03:36:32.000Z",
+        "description": "05年热爱音乐，摄影的AI小白\n毕业于211工科专业\ngap中学习ai与finance\n在这里记录我不断进步的过程",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "axlneomedia.com",
+                "end": 23,
+                "expanded_url": "http://axlneomedia.com",
+                "start": 0,
+                "url": "https://t.co/Lf5Auao7Og"
+              }
+            ]
+          }
+        },
+        "id": "1933730177949052928",
+        "is_identity_verified": false,
+        "location": "HongKong",
+        "most_recent_tweet_id": "2114333130408767794",
+        "name": "axl-AI（浇友版）",
+        "pinned_tweet_id": "2108882728141926579",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1933730177949052928/1790518302",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013280971781541891/9stA20qd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4595,
+          "following_count": 5070,
+          "like_count": 2836,
+          "listed_count": 3,
+          "media_count": 214,
+          "tweet_count": 1952
+        },
+        "url": "https://t.co/Lf5Auao7Og",
+        "username": "wei_xiao65473",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

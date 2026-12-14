@@ -1,0 +1,462 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125578262009294848",
+        "3_2125578261862469632",
+        "3_2125578262025994241",
+        "3_2125578261908602880"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596731871232",
+          "name": "Banking - Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596807368705",
+          "name": "Credit Cards - Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026294986",
+          "name": "MasterCard"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10044592030",
+          "name": "HSBC"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Government",
+          "id": "857878257630195712",
+          "name": "Government"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026294986",
+          "name": "MasterCard"
+        }
+      }
+    ],
+    "conversation_id": "2125578341583634555",
+    "created_at": "2026-11-25T13:12:22.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:12:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125578341583634555"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/raipsGGd8J",
+          "end": 91,
+          "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/1",
+          "media_key": "3_2125578262009294848",
+          "start": 68,
+          "url": "https://t.co/raipsGGd8J"
+        },
+        {
+          "display_url": "pic.x.com/raipsGGd8J",
+          "end": 91,
+          "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/2",
+          "media_key": "3_2125578261862469632",
+          "start": 68,
+          "url": "https://t.co/raipsGGd8J"
+        },
+        {
+          "display_url": "pic.x.com/raipsGGd8J",
+          "end": 91,
+          "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/3",
+          "media_key": "3_2125578262025994241",
+          "start": 68,
+          "url": "https://t.co/raipsGGd8J"
+        },
+        {
+          "display_url": "pic.x.com/raipsGGd8J",
+          "end": 91,
+          "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/4",
+          "media_key": "3_2125578261908602880",
+          "start": 68,
+          "url": "https://t.co/raipsGGd8J"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125578341583634555",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125578262009294848"
+      },
+      {
+        "media_key": "3_2125578261862469632"
+      },
+      {
+        "media_key": "3_2125578262025994241"
+      },
+      {
+        "media_key": "3_2125578261908602880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "HSBC Elite Mastercard®\n\n汇丰美国世界之极信用卡\n\n11.14获批 11.20 DHL寄出 11.25寄达并激活 https://t.co/raipsGGd8J"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125578262009294848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-SKuFbMAAkIjH.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125578261862469632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-SKtia0AA2JLt.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125578262025994241",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-SKuJaAAEWPcG.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2125578261908602880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-SKttawAAjZa0.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125578262009294848",
+            "3_2125578261862469632",
+            "3_2125578262025994241",
+            "3_2125578261908602880"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596731871232",
+              "name": "Banking - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596807368705",
+              "name": "Credit Cards - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026294986",
+              "name": "MasterCard"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044592030",
+              "name": "HSBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Government",
+              "id": "857878257630195712",
+              "name": "Government"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026294986",
+              "name": "MasterCard"
+            }
+          }
+        ],
+        "conversation_id": "2125578341583634555",
+        "created_at": "2026-11-25T13:12:22.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:12:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125578341583634555"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/raipsGGd8J",
+              "end": 91,
+              "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/1",
+              "media_key": "3_2125578262009294848",
+              "start": 68,
+              "url": "https://t.co/raipsGGd8J"
+            },
+            {
+              "display_url": "pic.x.com/raipsGGd8J",
+              "end": 91,
+              "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/2",
+              "media_key": "3_2125578261862469632",
+              "start": 68,
+              "url": "https://t.co/raipsGGd8J"
+            },
+            {
+              "display_url": "pic.x.com/raipsGGd8J",
+              "end": 91,
+              "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/3",
+              "media_key": "3_2125578262025994241",
+              "start": 68,
+              "url": "https://t.co/raipsGGd8J"
+            },
+            {
+              "display_url": "pic.x.com/raipsGGd8J",
+              "end": 91,
+              "expanded_url": "https://x.com/yanmin1105/status/2125578341583634555/photo/4",
+              "media_key": "3_2125578261908602880",
+              "start": 68,
+              "url": "https://t.co/raipsGGd8J"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125578341583634555",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125578262009294848"
+          },
+          {
+            "media_key": "3_2125578261862469632"
+          },
+          {
+            "media_key": "3_2125578262025994241"
+          },
+          {
+            "media_key": "3_2125578261908602880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "HSBC Elite Mastercard®\n\n汇丰美国世界之极信用卡\n\n11.14获批 11.20 DHL寄出 11.25寄达并激活 https://t.co/raipsGGd8J"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2125578341583634555",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2833,
+          "following_count": 637,
+          "like_count": 4703,
+          "listed_count": 6,
+          "media_count": 246,
+          "tweet_count": 2076
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

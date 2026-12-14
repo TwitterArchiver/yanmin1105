@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126949170041032704"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2126194931043864740",
+    "created_at": "2026-11-29T07:59:35.000Z",
+    "display_text_range": [
+      13,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T08:59:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126949177125134794"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1581209973094109185",
+          "start": 0,
+          "username": "hhh84672361"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sWWnTcv0TG",
+          "end": 68,
+          "expanded_url": "https://x.com/yanmin1105/status/2126949177125134794/photo/1",
+          "media_key": "3_2126949170041032704",
+          "start": 45,
+          "url": "https://t.co/sWWnTcv0TG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126949177125134794",
+    "in_reply_to_user_id": "1581209973094109185",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126949170041032704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126194931043864740",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hhh84672361 自费开的专注达没显示，前几天去积水潭新龙泽刷医保开的专也没显示 https://t.co/sWWnTcv0TG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2126949170041032704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYRxAEebkAAaZOD.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126194918565822464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHDA2xbQAAQT3x.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126194918498664448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHDA2hagAA1Kt6.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126194918481895424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHDA2daoAALvoJ.jpg",
+        "width": 942
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126194918960025600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHDA4PaUAAIrvx.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126949170041032704"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2126194931043864740",
+        "created_at": "2026-11-29T07:59:35.000Z",
+        "display_text_range": [
+          13,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:59:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126949177125134794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1581209973094109185",
+              "start": 0,
+              "username": "hhh84672361"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sWWnTcv0TG",
+              "end": 68,
+              "expanded_url": "https://x.com/yanmin1105/status/2126949177125134794/photo/1",
+              "media_key": "3_2126949170041032704",
+              "start": 45,
+              "url": "https://t.co/sWWnTcv0TG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126949177125134794",
+        "in_reply_to_user_id": "1581209973094109185",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126949170041032704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126194931043864740",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hhh84672361 自费开的专注达没显示，前几天去积水潭新龙泽刷医保开的专也没显示 https://t.co/sWWnTcv0TG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126194918565822464",
+            "3_2126194918498664448",
+            "3_2126194918481895424",
+            "3_2126194918960025600"
+          ]
+        },
+        "author_id": "1581209973094109185",
+        "conversation_id": "2126194931043864740",
+        "created_at": "2026-11-27T06:02:29.000Z",
+        "display_text_range": [
+          0,
+          109
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:02:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126194931043864740"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 5,
+              "start": 0,
+              "tag": "药圈速报"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fXkj1QQifR",
+              "end": 133,
+              "expanded_url": "https://x.com/hhh84672361/status/2126194931043864740/photo/1",
+              "media_key": "3_2126194918565822464",
+              "start": 110,
+              "url": "https://t.co/fXkj1QQifR"
+            },
+            {
+              "display_url": "pic.x.com/fXkj1QQifR",
+              "end": 133,
+              "expanded_url": "https://x.com/hhh84672361/status/2126194931043864740/photo/2",
+              "media_key": "3_2126194918498664448",
+              "start": 110,
+              "url": "https://t.co/fXkj1QQifR"
+            },
+            {
+              "display_url": "pic.x.com/fXkj1QQifR",
+              "end": 133,
+              "expanded_url": "https://x.com/hhh84672361/status/2126194931043864740/photo/3",
+              "media_key": "3_2126194918481895424",
+              "start": 110,
+              "url": "https://t.co/fXkj1QQifR"
+            },
+            {
+              "display_url": "pic.x.com/fXkj1QQifR",
+              "end": 133,
+              "expanded_url": "https://x.com/hhh84672361/status/2126194931043864740/photo/4",
+              "media_key": "3_2126194918960025600",
+              "start": 110,
+              "url": "https://t.co/fXkj1QQifR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126194931043864740",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126194918565822464"
+          },
+          {
+            "media_key": "3_2126194918498664448"
+          },
+          {
+            "media_key": "3_2126194918481895424"
+          },
+          {
+            "media_key": "3_2126194918960025600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 4411,
+          "like_count": 15,
+          "quote_count": 3,
+          "reply_count": 11,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "#药圈速报\n今后换医院套开精神药品将不复存在\n国家医保服务平台上线“连续用药管理”功能，可查询开药记录，包括自费号，范围覆盖全国所有定点 医疗机构和定点零售药店，在就医时，参保人还可授权接诊大夫查看本人的既往用药情况。 https://t.co/fXkj1QQifR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2126949177125134794",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2844,
+          "following_count": 639,
+          "like_count": 4704,
+          "listed_count": 6,
+          "media_count": 249,
+          "tweet_count": 2083
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-15T09:06:57.000Z",
+        "description": "",
+        "id": "1581209973094109185",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126925176965308784",
+        "name": "eabab🪺🍥💙💛🇵🇸🇯🇵",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1581209973094109185/1762520609",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938289246164684806/cr4zfItR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 1735,
+          "like_count": 11084,
+          "listed_count": 1,
+          "media_count": 220,
+          "tweet_count": 2166
+        },
+        "url": "",
+        "username": "hhh84672361",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

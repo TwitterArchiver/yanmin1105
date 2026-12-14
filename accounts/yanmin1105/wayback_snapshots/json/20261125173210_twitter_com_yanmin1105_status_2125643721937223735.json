@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125643716430123008"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2125578341583634555",
+    "created_at": "2026-11-25T17:32:10.000Z",
+    "display_text_range": [
+      21,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T18:32:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125643721937223735"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1513035734844059649",
+          "start": 0,
+          "username": "Bingkler"
+        },
+        {
+          "end": 20,
+          "id": "4839026072",
+          "start": 10,
+          "username": "Ryusoohow"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/MvRzG1aPvg",
+          "end": 48,
+          "expanded_url": "https://x.com/yanmin1105/status/2125643721937223735/photo/1",
+          "media_key": "3_2125643716430123008",
+          "start": 25,
+          "url": "https://t.co/MvRzG1aPvg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125643721937223735",
+    "in_reply_to_user_id": "1904539885769457665",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125643716430123008"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125643311256093056",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Bingkler @Ryusoohow 陪一个 https://t.co/MvRzG1aPvg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2125643716430123008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX_Nsqzb0AAPrl9.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125643716430123008"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2125578341583634555",
+        "created_at": "2026-11-25T17:32:10.000Z",
+        "display_text_range": [
+          21,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:32:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125643721937223735"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1513035734844059649",
+              "start": 0,
+              "username": "Bingkler"
+            },
+            {
+              "end": 20,
+              "id": "4839026072",
+              "start": 10,
+              "username": "Ryusoohow"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/MvRzG1aPvg",
+              "end": 48,
+              "expanded_url": "https://x.com/yanmin1105/status/2125643721937223735/photo/1",
+              "media_key": "3_2125643716430123008",
+              "start": 25,
+              "url": "https://t.co/MvRzG1aPvg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125643721937223735",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125643716430123008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125643311256093056",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bingkler @Ryusoohow 陪一个 https://t.co/MvRzG1aPvg"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2125578341583634555",
+        "created_at": "2026-11-25T17:30:32.000Z",
+        "display_text_range": [
+          21,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T18:30:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125643311256093056"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1513035734844059649",
+              "start": 0,
+              "username": "Bingkler"
+            },
+            {
+              "end": 20,
+              "id": "4839026072",
+              "start": 10,
+              "username": "Ryusoohow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125643311256093056",
+        "in_reply_to_user_id": "1513035734844059649",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125635612015473133",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bingkler @Ryusoohow 确实算是"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2125643721937223735",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2833,
+          "following_count": 636,
+          "like_count": 4703,
+          "listed_count": 6,
+          "media_count": 247,
+          "tweet_count": 2079
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T06:06:58.000Z",
+        "description": "简体 / 繁體 / English | Transgender-friendly | Technology | 🚫 NON-Political 🚫 | Minecraft | Arknights | IdentityV | 精神状态堪忧 | 对大多数人友好 | 梦想是让死者苏生 |",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bingkler.com",
+                "end": 23,
+                "expanded_url": "http://bingkler.com",
+                "start": 0,
+                "url": "https://t.co/Bmw8qpVcBv"
+              }
+            ]
+          }
+        },
+        "id": "1513035734844059649",
+        "is_identity_verified": false,
+        "location": "ShangHai",
+        "most_recent_tweet_id": "2125636364473692381",
+        "name": "Bingkler",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513035734844059649/1700378423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1717177890356580352/Fpvn8tR4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 160,
+          "following_count": 707,
+          "like_count": 3790,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 546
+        },
+        "url": "https://t.co/Bmw8qpVcBv",
+        "username": "Bingkler",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-01-31T08:35:19.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "fand.dev",
+                "end": 23,
+                "expanded_url": "http://fand.dev",
+                "start": 0,
+                "url": "https://t.co/UaYnyfpKs5"
+              }
+            ]
+          }
+        },
+        "id": "4839026072",
+        "is_identity_verified": false,
+        "location": "🇰🇷",
+        "most_recent_tweet_id": "2125637566707998818",
+        "name": "Mint",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4839026072/1784618540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111560831142096896/3FW-yeDt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 718,
+          "following_count": 191,
+          "like_count": 4501,
+          "listed_count": 4,
+          "media_count": 200,
+          "tweet_count": 2476
+        },
+        "url": "https://t.co/UaYnyfpKs5",
+        "username": "Ryusoohow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2124056477656903982",
+    "created_at": "2026-11-21T11:06:10.000Z",
+    "display_text_range": [
+      10,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:06:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124097028972273797"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2081202468592230400",
+          "start": 0,
+          "username": "Cazima_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124097028972273797",
+    "in_reply_to_user_id": "2081202468592230400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124096143206551734",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cazima_1 行内等级白金，卡组织等级世界"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2124056477656903982",
+        "created_at": "2026-11-21T11:06:10.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:06:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124097028972273797"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2081202468592230400",
+              "start": 0,
+              "username": "Cazima_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124097028972273797",
+        "in_reply_to_user_id": "2081202468592230400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124096143206551734",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cazima_1 行内等级白金，卡组织等级世界"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2081202468592230400",
+        "conversation_id": "2124056477656903982",
+        "created_at": "2026-11-21T11:02:38.000Z",
+        "display_text_range": [
+          12,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:02:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124096143206551734"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124096143206551734",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124056477656903982",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 原来这卡也是世界卡，申请界面上写的白金卡"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2124097028972273797",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2833,
+          "following_count": 632,
+          "like_count": 4697,
+          "listed_count": 6,
+          "media_count": 245,
+          "tweet_count": 2063
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T02:20:40.000Z",
+        "description": "推特新人(?) § 似乎不介意任何话题 § 淳朴善良不troll § 好想吃氯硝西泮(?) §🌹 § 头像偷的 @susudust",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 56,
+                "username": "susudust"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/cazima",
+                "end": 23,
+                "expanded_url": "http://t.me/cazima",
+                "start": 0,
+                "url": "https://t.co/BlYv1qelo8"
+              }
+            ]
+          }
+        },
+        "id": "2081202468592230400",
+        "is_identity_verified": false,
+        "location": "?",
+        "most_recent_tweet_id": "2124096143206551734",
+        "name": "Cazima",
+        "pinned_tweet_id": "2082064650498416695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081202468592230400/1785169995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081204773672595456/w7Zk7rtg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 86,
+          "like_count": 1783,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 516
+        },
+        "url": "https://t.co/BlYv1qelo8",
+        "username": "Cazima_1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

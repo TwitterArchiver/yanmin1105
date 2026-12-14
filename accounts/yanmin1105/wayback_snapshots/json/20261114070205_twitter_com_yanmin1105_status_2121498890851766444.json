@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2121431582556946479",
+    "created_at": "2026-11-14T07:02:05.000Z",
+    "display_text_range": [
+      9,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T08:02:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121498890851766444"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1148318752938704897",
+          "start": 0,
+          "username": "hitlo10"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121498890851766444",
+    "in_reply_to_user_id": "1148318752938704897",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121431582556946479",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hitlo10 ？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2121431582556946479",
+        "created_at": "2026-11-14T07:02:05.000Z",
+        "display_text_range": [
+          9,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T08:02:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121498890851766444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1148318752938704897",
+              "start": 0,
+              "username": "hitlo10"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121498890851766444",
+        "in_reply_to_user_id": "1148318752938704897",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121431582556946479",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hitlo10 ？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1148318752938704897",
+        "conversation_id": "2121431582556946479",
+        "created_at": "2026-11-14T02:34:38.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T03:34:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121431582556946479"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121431582556946479",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 107,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "🐟：吃一口徐子徐孙🥺\n我：吃一口鱼子酱🥰🥰🥰🥰\n比手机都好玩嘿！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2121498890851766444",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2806,
+          "following_count": 633,
+          "like_count": 4692,
+          "listed_count": 5,
+          "media_count": 241,
+          "tweet_count": 2042
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-07-08T19:51:40.000Z",
+        "description": "把扳机扣在指尖！把扳机扣在指尖！\n主人@cutmywristplz",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 19,
+                "username": "cutmywristplz"
+              }
+            ]
+          }
+        },
+        "id": "1148318752938704897",
+        "is_identity_verified": false,
+        "location": "康莱德",
+        "most_recent_tweet_id": "2121431582556946479",
+        "name": "讨厌做选择题",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1148318752938704897/1791295688",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107472922814349312/-GMlqW4e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 49,
+          "like_count": 153,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 106
+        },
+        "url": "",
+        "username": "hitlo10",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

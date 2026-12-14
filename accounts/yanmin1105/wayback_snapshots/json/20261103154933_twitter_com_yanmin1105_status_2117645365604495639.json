@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2117500637483311448",
+    "created_at": "2026-11-03T15:49:33.000Z",
+    "display_text_range": [
+      14,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T16:49:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117645365604495639"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1725414680548843520",
+          "start": 0,
+          "username": "owen19981993"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117645365604495639",
+    "in_reply_to_user_id": "1725414680548843520",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117500637483311448",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@owen19981993 我估计是银行的活动条款和服务细则变更，你没有授权以电邮形式送达，所以就给你邮寄了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2117500602825736192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLflEsagAAYHjt.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2117500637483311448",
+        "created_at": "2026-11-03T15:49:33.000Z",
+        "display_text_range": [
+          14,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T16:49:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117645365604495639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1725414680548843520",
+              "start": 0,
+              "username": "owen19981993"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117645365604495639",
+        "in_reply_to_user_id": "1725414680548843520",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117500637483311448",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@owen19981993 我估计是银行的活动条款和服务细则变更，你没有授权以电邮形式送达，所以就给你邮寄了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117500602825736192"
+          ]
+        },
+        "author_id": "1725414680548843520",
+        "conversation_id": "2117500637483311448",
+        "created_at": "2026-11-03T06:14:27.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T07:14:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117500637483311448"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rnYsiWAcpW",
+              "end": 77,
+              "expanded_url": "https://x.com/owen19981993/status/2117500637483311448/photo/1",
+              "media_key": "3_2117500602825736192",
+              "start": 54,
+              "url": "https://t.co/rnYsiWAcpW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117500637483311448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117500602825736192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4040,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我没有办过中银香港的信用卡\n\n怎么今天突然给我寄了一封信\n\n信里面就是这些东西\n\n也没有卡，有人收到信吗？ https://t.co/rnYsiWAcpW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2117645365604495639",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2781,
+          "following_count": 612,
+          "like_count": 4629,
+          "listed_count": 5,
+          "media_count": 234,
+          "tweet_count": 2005
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-17T07:25:01.000Z",
+        "description": "银行｜加密｜投资｜AI｜自媒体\nYouTuber\n当你觉得为时已晚的时候 · 恰恰是最早的时候",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@copytoOWEN",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@copytoOWEN",
+                "start": 0,
+                "url": "https://t.co/DxszKfvfNt"
+              }
+            ]
+          }
+        },
+        "id": "1725414680548843520",
+        "is_identity_verified": true,
+        "location": "YouTube👉🏻",
+        "most_recent_tweet_id": "2117565210848645567",
+        "name": "加密欧文",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1725414680548843520/1791836276",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115932206535446528/qVjQBqua_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1088,
+          "following_count": 399,
+          "like_count": 694,
+          "listed_count": 4,
+          "media_count": 190,
+          "tweet_count": 1159
+        },
+        "url": "https://t.co/DxszKfvfNt",
+        "username": "owen19981993",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

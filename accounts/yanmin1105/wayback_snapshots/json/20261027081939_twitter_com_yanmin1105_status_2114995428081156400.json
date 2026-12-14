@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114673006702370957",
+    "created_at": "2026-10-27T08:19:39.000Z",
+    "display_text_range": [
+      10,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T09:19:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114995428081156400"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1144057372769341440",
+          "start": 0,
+          "username": "AkinoNya"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114995428081156400",
+    "in_reply_to_user_id": "1144057372769341440",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114703756172595521",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AkinoNya 动感银行App也可以"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114673006702370957",
+        "created_at": "2026-10-27T08:19:39.000Z",
+        "display_text_range": [
+          10,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:19:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114995428081156400"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1144057372769341440",
+              "start": 0,
+              "username": "AkinoNya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114995428081156400",
+        "in_reply_to_user_id": "1144057372769341440",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114703756172595521",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AkinoNya 动感银行App也可以"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1144057372769341440",
+        "conversation_id": "2114673006702370957",
+        "created_at": "2026-10-26T13:00:39.000Z",
+        "display_text_range": [
+          12,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T14:00:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114703756172595521"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114703756172595521",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 542,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114673006702370957",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 CNCBI 是不是关掉寄信申请只能线下了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114995428081156400",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2745,
+          "following_count": 603,
+          "like_count": 4579,
+          "listed_count": 5,
+          "media_count": 224,
+          "tweet_count": 1961
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-06-27T01:38:28.000Z",
+        "description": "计算机科学你把人害惨了。劝人学 EE(Power)/ME，劝人买沪深 300 第 114514 人。\n大肥鱼 @BigFatBlueWhale\n并非独立开发，Building Termind: https://t.co/6wje2pI3bJ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 71,
+                "start": 55,
+                "username": "BigFatBlueWhale"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "termind.akinokaede.com",
+                "end": 120,
+                "expanded_url": "https://termind.akinokaede.com",
+                "start": 97,
+                "url": "https://t.co/6wje2pI3bJ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "akinokae.de",
+                "end": 23,
+                "expanded_url": "https://akinokae.de",
+                "start": 0,
+                "url": "https://t.co/uNiGTwQcTQ"
+              }
+            ]
+          }
+        },
+        "id": "1144057372769341440",
+        "is_identity_verified": false,
+        "location": "_fw_start + 0x200000",
+        "most_recent_tweet_id": "2114973041256255511",
+        "name": "秋野かえで",
+        "pinned_tweet_id": "2104259846807916923",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1144057372769341440/1785952114",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085060269676670976/wuTmo_dd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161,
+          "following_count": 62,
+          "like_count": 120,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 916
+        },
+        "url": "https://t.co/uNiGTwQcTQ",
+        "username": "AkinoNya",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2120143871019491577",
+    "created_at": "2026-11-11T13:31:14.000Z",
+    "display_text_range": [
+      17,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T14:31:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120509660482687145"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1682023458736332806",
+          "start": 0,
+          "username": "xiaoyi482524855"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120509660482687145",
+    "in_reply_to_user_id": "1682023458736332806",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120143871019491577",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoyi482524855 马上就要研究分离定律和自由组合定律了吗"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2120143859229528064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWxDm2IaEAA1zso.jpg",
+        "width": 874
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2120143871019491577",
+        "created_at": "2026-11-11T13:31:14.000Z",
+        "display_text_range": [
+          17,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T14:31:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120509660482687145"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1682023458736332806",
+              "start": 0,
+              "username": "xiaoyi482524855"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120509660482687145",
+        "in_reply_to_user_id": "1682023458736332806",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120143871019491577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoyi482524855 马上就要研究分离定律和自由组合定律了吗"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120143859229528064"
+          ]
+        },
+        "author_id": "1682023458736332806",
+        "conversation_id": "2120143871019491577",
+        "created_at": "2026-11-10T13:17:43.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T14:17:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120143871019491577"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FVBYzIjhAX",
+              "end": 35,
+              "expanded_url": "https://x.com/xiaoyi482524855/status/2120143871019491577/photo/1",
+              "media_key": "3_2120143859229528064",
+              "start": 12,
+              "url": "https://t.co/FVBYzIjhAX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120143871019491577",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120143859229528064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1199,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我结婚啦，欢迎来随彩礼 https://t.co/FVBYzIjhAX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2120509660482687145",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2802,
+          "following_count": 632,
+          "like_count": 4673,
+          "listed_count": 5,
+          "media_count": 238,
+          "tweet_count": 2030
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-20T13:43:48.000Z",
+        "description": "人类",
+        "id": "1682023458736332806",
+        "is_identity_verified": false,
+        "location": "距离你5米",
+        "most_recent_tweet_id": "2120380196788605074",
+        "name": "白白白素贞",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1682023458736332806/1719806107",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103632742206611456/bvOiZyb0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1639,
+          "following_count": 163,
+          "like_count": 465,
+          "listed_count": 5,
+          "media_count": 161,
+          "tweet_count": 1739
+        },
+        "url": "",
+        "username": "xiaoyi482524855",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

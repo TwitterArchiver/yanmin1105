@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2121812009356521553",
+    "created_at": "2026-11-16T01:24:10.000Z",
+    "display_text_range": [
+      15,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T02:24:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122138625320288713"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1980622342444445700",
+          "start": 0,
+          "username": "MaoHenry77040"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122138625320288713",
+    "in_reply_to_user_id": "1980622342444445700",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121812009356521553",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MaoHenry77040 卓越理财的蓝狮子在全球的万事达网络ATM也是免手续费的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 784,
+        "media_key": "3_2121811840091222016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXIwoHDa8AAFLX9.jpg",
+        "width": 1168
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2121812009356521553",
+        "created_at": "2026-11-16T01:24:10.000Z",
+        "display_text_range": [
+          15,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T02:24:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122138625320288713"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1980622342444445700",
+              "start": 0,
+              "username": "MaoHenry77040"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122138625320288713",
+        "in_reply_to_user_id": "1980622342444445700",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121812009356521553",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MaoHenry77040 卓越理财的蓝狮子在全球的万事达网络ATM也是免手续费的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121811840091222016"
+          ]
+        },
+        "author_id": "1980622342444445700",
+        "conversation_id": "2121812009356521553",
+        "created_at": "2026-11-15T03:46:19.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T04:46:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121812009356521553"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kNyKcNeM3F",
+              "end": 98,
+              "expanded_url": "https://x.com/MaoHenry77040/status/2121812009356521553/photo/1",
+              "media_key": "3_2121811840091222016",
+              "start": 75,
+              "url": "https://t.co/kNyKcNeM3F"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121812009356521553",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121811840091222016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "哪些香港银行卡在内地取现可以免手续费？\n\n“香港卡在内地取现到底免不免手续费？”\n\n先给结论：确实有免的，但绝大多数人手里的卡，根本不在“免费区”。\n\n很多人以为办了张香港卡就能在内地随便取钱不花钱，结果第一次在楼下ATM取了2000块，扣了50港币手续费，才发现自己拿的是汇丰的“红狮子”，不是免费的“蓝狮子”。\n\n香港卡免手续费这件事，跟你在哪家银行开的户关系不大，跟你手里拿的是哪张卡、去的是哪台ATM，关系极大。\n\n下面把2026年真正能在内地取现免手续费的几张卡拆开说，你看完就知道自己手里那张到底免不免、怎么取才不白交钱。\n\n第一张：汇丰“蓝狮子”——免的是“汇丰ATM”，不是“所有ATM”\n汇丰有两张卡，长得差不多，待遇天差地别。\n\n红狮子（银联提款卡） ：开户自动发，内地汇丰ATM取现20港币/笔，其它银联ATM50港币/笔。这张卡免手续费这条路基本堵死。\n\n蓝狮子（万事达扣账卡） ：需要你自己在HSBC HK App里主动申请，不是开户就给的。这张卡在内地汇丰ATM取现0手续费。但注意：只免汇丰自己的ATM。\n\n有真实案例：客户开户拿到红狮子就走了，以为“汇丰卡在内地取现免费”，在内地汇丰ATM取了三次，扣了60港币才发现拿错卡。蓝狮子不会自动配发，你不主动申请，就等于自动放弃了免费取现的资格。\n\n第二张：工银亚洲——免的是“工行ATM”，覆盖最广\n\n工银亚洲的港币借记卡，在内地近9万台中国工商银行的ATM上取人民币现金，手续费全免，每笔至少省15港币。工银亚洲明确写了这是“专属优惠”。\n\n这张卡的覆盖面在几家里算大的，因为工行在内地的网点密度高，找一台工行ATM不难。但别拿着它去别的银行ATM取，工银亚洲只免自己体系内的。其他银联ATM每笔收15港币。\n\n第三张：建银亚洲——免的是“建行ATM”\n\n逻辑跟工银亚洲一样：建银亚洲的卡，在内地建行ATM取现免费，其它内地银联ATM每笔15港币。如果你所在的城市建行网点多，这张卡够用。\n\n第四张：渣打“多货币万事达扣账卡”——免的是“Mastercard网络”\n\n渣打这张卡的免手续费范围写得很明确：全球Mastercard或Maestro的ATM取现，手续费全免，外币消费也免1.95%的外币手续费。内地很多银行的ATM都接Mastercard网络，覆盖面不窄。\n\n另外，渣打的优先理财、Premium理财等账户，海外取款本身就有手续费豁免政策，普通账户则是每笔15港币、卓越理财每月前3笔免。卡和账户等级对上了，才是真免费。\n\n第五张：中银香港万事达扣账卡——免的是“海外”，内地除外\n\n这张卡很多文章推，但有一句话必须说清楚：“除香港和内地，全球万事达ATM取现都免费” 。也就是说，你拿着它在内地ATM取现，不在免费范围内。有人冲着“中银万事达扣账卡取款0手续费”去办，结果在内地取了一笔被扣了50港币，血亏。\n这张卡适合海外用，不适合专门拿来内地取现。\n\n还有一条“隐藏规则”：高端理财账户的免手续费额度，如果你在汇丰、渣打、恒生等银行达到一定的月均存款要求（通常10万到100万港币不等），银行会给你每月2到5笔的免手续费取现额度，超出部分才按标准收费。恒生的优越理财客户，在全球银联ATM取现免手续费。这不是卡种决定的，是账户等级决定的。你存的钱够多，银行愿意帮你把这笔小钱免掉。\n\n总结一句\n香港卡在内地取现免手续费，不是“哪家银行免费”，是“哪张卡、去哪台ATM” 。\n\n想免手续费，记住三条：汇丰拿蓝狮子去汇丰ATM；工银亚洲去工行ATM；建银亚洲去建行ATM。渣打多货币万事达卡走Mastercard网络，覆盖面更广。中银万事达扣账卡内地取现不免费，别被“0手续费”的宣传带偏。\n\n最容易踩的坑，不是没选对银行，是选对了银行却拿错了卡、跑错了ATM。你开户的时候没人提醒你“蓝狮子要主动申请”，你取钱的时候也没人告诉你“这台机器不是汇丰的”。先看清楚手里那张卡的全名，再查清楚附近哪台ATM属于它的免费网络，再动手取。不然你每取一笔，都在替自己的“以为”交学费。\n\n#香港银行#香港银行账户#香港账户#汇丰蓝狮子#离岸银行账户#海外银行账户#渣打银行#中银香港#万事达"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 8319,
+          "like_count": 59,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "哪些香港银行卡在内地取现可以免手续费？\n\n“香港卡在内地取现到底免不免手续费？”\n\n先给结论：确实有免的，但绝大多数人手里的卡，根本不在“免费区”。 https://t.co/kNyKcNeM3F"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2122138625320288713",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2809,
+          "following_count": 632,
+          "like_count": 4692,
+          "listed_count": 5,
+          "media_count": 241,
+          "tweet_count": 2044
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-21T13:09:33.000Z",
+        "description": "💳 港美卡｜📱eSIM｜🪜VPN\n💰 嘉信理财 / IBKR盈透｜🇭🇰 香港券商\n🇺🇸 美股｜纳指｜交易心得\n🔍 转账实测 | 省钱攻略 | 羊毛党\n🐒大厂程序猿｜⚽️足球迷\nsim卡购卡：https://t.co/1n1ZrFrXna",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "87.simpanda.cc",
+                "end": 118,
+                "expanded_url": "https://87.simpanda.cc",
+                "start": 95,
+                "url": "https://t.co/1n1ZrFrXna"
+              }
+            ]
+          }
+        },
+        "id": "1980622342444445700",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122133654545797262",
+        "name": "henry mao",
+        "pinned_tweet_id": "2114969895435710949",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099024421390528512/_OpEJosN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8526,
+          "following_count": 6925,
+          "like_count": 11289,
+          "listed_count": 7,
+          "media_count": 219,
+          "tweet_count": 7432
+        },
+        "url": "",
+        "username": "MaoHenry77040",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

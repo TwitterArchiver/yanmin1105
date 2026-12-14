@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114673006702370957",
+    "created_at": "2026-10-27T08:19:18.000Z",
+    "display_text_range": [
+      17,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T09:19:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114995339547832627"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1786973902109081600",
+          "start": 0,
+          "username": "daniel_praguepp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114995339547832627",
+    "in_reply_to_user_id": "1786973902109081600",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114692993752105259",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@daniel_praguepp 可以豁免"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114673006702370957",
+        "created_at": "2026-10-27T08:19:18.000Z",
+        "display_text_range": [
+          17,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T09:19:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114995339547832627"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1786973902109081600",
+              "start": 0,
+              "username": "daniel_praguepp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114995339547832627",
+        "in_reply_to_user_id": "1786973902109081600",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114692993752105259",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@daniel_praguepp 可以豁免"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1786973902109081600",
+        "conversation_id": "2114673006702370957",
+        "created_at": "2026-10-26T12:17:53.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T13:17:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114692993752105259"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114692993752105259",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 212,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114688656661471709",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 第二年要年费"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114995339547832627",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2745,
+          "following_count": 603,
+          "like_count": 4579,
+          "listed_count": 5,
+          "media_count": 224,
+          "tweet_count": 1959
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-05T04:21:35.000Z",
+        "description": "Serial Entrepreneur | Full‑Stack Dev | Ex‑IPO founder \nStock Market & Scientific Research \n🇺🇸  |  YouTube ↓",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@daniel-deng-h…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@daniel-deng-h8r",
+                "start": 0,
+                "url": "https://t.co/WifE5fMQPI"
+              }
+            ]
+          }
+        },
+        "id": "1786973902109081600",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2114992532732211598",
+        "name": "daniel",
+        "pinned_tweet_id": "2114164046085927046",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1786973902109081600/1787967612",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095796341406355457/6PuyfWD9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4345,
+          "following_count": 5727,
+          "like_count": 7644,
+          "listed_count": 4,
+          "media_count": 645,
+          "tweet_count": 8146
+        },
+        "url": "https://t.co/WifE5fMQPI",
+        "username": "daniel_praguepp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

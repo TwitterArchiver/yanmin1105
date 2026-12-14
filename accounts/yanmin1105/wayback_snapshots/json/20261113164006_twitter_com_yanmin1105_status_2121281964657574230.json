@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121281877084700679"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121281964657574230",
+    "created_at": "2026-11-13T16:40:06.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:39:48.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121281888421847076",
+      "2121281964657574230"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/VV1ANt1DYa",
+          "end": 70,
+          "expanded_url": "https://x.com/yanmin1105/status/2121281964657574230/photo/1",
+          "media_key": "3_2121281877084700679",
+          "start": 47,
+          "url": "https://t.co/VV1ANt1DYa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121281964657574230",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121281877084700679"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "信封写的\n****************  （省略详细地址）NANKAI QU\nCHINA https://t.co/VV1ANt1DYa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1278,
+        "media_key": "3_2121281877084700679",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBOoNAbgAcAoUB.jpg",
+        "width": 755
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121281877084700679"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121281888421847076",
+        "created_at": "2026-11-13T16:39:48.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:39:48.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121281888421847076",
+          "2121281964657574230"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ADMLP6ZYVI",
+              "end": 62,
+              "expanded_url": "https://x.com/yanmin1105/status/2121281888421847076/photo/1",
+              "media_key": "3_2121281877084700679",
+              "start": 39,
+              "url": "https://t.co/ADMLP6ZYVI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121281888421847076",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121281877084700679"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "信封写的\n****************  NANKAI QU\nCHINA https://t.co/ADMLP6ZYVI"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121281877084700679"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121281964657574230",
+        "created_at": "2026-11-13T16:40:06.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:39:48.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121281888421847076",
+          "2121281964657574230"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VV1ANt1DYa",
+              "end": 70,
+              "expanded_url": "https://x.com/yanmin1105/status/2121281964657574230/photo/1",
+              "media_key": "3_2121281877084700679",
+              "start": 47,
+              "url": "https://t.co/VV1ANt1DYa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121281964657574230",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121281877084700679"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "信封写的\n****************  （省略详细地址）NANKAI QU\nCHINA https://t.co/VV1ANt1DYa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2121281964657574230",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2807,
+          "following_count": 634,
+          "like_count": 4691,
+          "listed_count": 5,
+          "media_count": 241,
+          "tweet_count": 2039
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

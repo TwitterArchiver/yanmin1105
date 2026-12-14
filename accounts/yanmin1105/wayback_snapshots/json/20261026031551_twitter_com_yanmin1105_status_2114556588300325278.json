@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114348857853452791",
+    "created_at": "2026-10-26T03:15:51.000Z",
+    "display_text_range": [
+      13,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T04:15:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114556588300325278"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2102145302979604480",
+          "start": 0,
+          "username": "zrchongxian"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114556588300325278",
+    "in_reply_to_user_id": "2102145302979604480",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114348857853452791",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zrchongxian AI限制的是卡BIN，卡BIN是受发卡行，卡组织，卡种类影响的，中信和广发的BIN直接就告诉收单方这个是中国大陆的卡了，所以说是用不了AI的"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1800,
+        "media_key": "3_2114348832645611520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVetD50agAAMGtk.jpg",
+        "width": 2751
+      },
+      {
+        "height": 1846,
+        "media_key": "3_2114348847237681152",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVetEwLb0AA3jDr.jpg",
+        "width": 2734
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114348857853452791",
+        "created_at": "2026-10-26T03:15:51.000Z",
+        "display_text_range": [
+          13,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T04:15:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114556588300325278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2102145302979604480",
+              "start": 0,
+              "username": "zrchongxian"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114556588300325278",
+        "in_reply_to_user_id": "2102145302979604480",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114348857853452791",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zrchongxian AI限制的是卡BIN，卡BIN是受发卡行，卡组织，卡种类影响的，中信和广发的BIN直接就告诉收单方这个是中国大陆的卡了，所以说是用不了AI的"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114348832645611520",
+            "3_2114348847237681152"
+          ]
+        },
+        "author_id": "2102145302979604480",
+        "conversation_id": "2114348857853452791",
+        "created_at": "2026-10-25T13:30:25.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:30:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114348857853452791"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qAeQxbE7mu",
+              "end": 90,
+              "expanded_url": "https://x.com/zrchongxian/status/2114348857853452791/photo/1",
+              "media_key": "3_2114348832645611520",
+              "start": 67,
+              "url": "https://t.co/qAeQxbE7mu"
+            },
+            {
+              "display_url": "pic.x.com/qAeQxbE7mu",
+              "end": 90,
+              "expanded_url": "https://x.com/zrchongxian/status/2114348857853452791/photo/1",
+              "media_key": "3_2114348847237681152",
+              "start": 67,
+              "url": "https://t.co/qAeQxbE7mu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114348857853452791",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114348832645611520"
+          },
+          {
+            "media_key": "3_2114348847237681152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 948,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "帮朋友问下，有这两张运通卡可以订阅AI,海外付款并且丝滑走遍美国🇺🇸吗？\n\n1、中信运通借记卡\n2、广发 luck运通借记卡透明卡片 https://t.co/qAeQxbE7mu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114556588300325278",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2660,
+          "following_count": 603,
+          "like_count": 4572,
+          "listed_count": 5,
+          "media_count": 222,
+          "tweet_count": 1939
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-21T21:19:15.000Z",
+        "description": "重现哥\n出海跨境资产和服务体验官\n(AI、数字货币、金融、通信、云服务等)\n以人为本，会订阅使用AI不会盲从\n偶尔关注职场文化\n\n所发贴文仅为个人分享",
+        "id": "2102145302979604480",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114553187709718593",
+        "name": "昨日重现",
+        "pinned_tweet_id": "2109124569785360651",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113862892588236800/51c4xua2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3400,
+          "following_count": 3339,
+          "like_count": 435,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 1620
+        },
+        "url": "",
+        "username": "zrchongxian",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114315349546110976"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114266839513813186",
+    "created_at": "2026-10-25T11:17:17.000Z",
+    "display_text_range": [
+      16,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T12:17:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114315357209104701"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "420175982",
+          "start": 0,
+          "username": "sino_go_global"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/JX8PPRq0AM",
+          "end": 57,
+          "expanded_url": "https://x.com/yanmin1105/status/2114315357209104701/photo/1",
+          "media_key": "3_2114315349546110976",
+          "start": 34,
+          "url": "https://t.co/JX8PPRq0AM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114315357209104701",
+    "in_reply_to_user_id": "420175982",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114315349546110976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114266839513813186",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sino_go_global 中国电信香港的也是这样，内地查不到 https://t.co/JX8PPRq0AM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114315349546110976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVeOm7jaEAAHAYE.jpg",
+        "width": 945
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2114266747306135552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdiZ6GaUAAwhvo.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1454,
+        "media_key": "3_2114266747301945344",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdiZ6FaYAAWFPX.jpg",
+        "width": 672
+      },
+      {
+        "height": 1454,
+        "media_key": "3_2114266747314618368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVdiZ6IbwAA8saF.jpg",
+        "width": 668
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114315349546110976"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114266839513813186",
+        "created_at": "2026-10-25T11:17:17.000Z",
+        "display_text_range": [
+          16,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T12:17:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114315357209104701"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "420175982",
+              "start": 0,
+              "username": "sino_go_global"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/JX8PPRq0AM",
+              "end": 57,
+              "expanded_url": "https://x.com/yanmin1105/status/2114315357209104701/photo/1",
+              "media_key": "3_2114315349546110976",
+              "start": 34,
+              "url": "https://t.co/JX8PPRq0AM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114315357209104701",
+        "in_reply_to_user_id": "420175982",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114315349546110976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114266839513813186",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sino_go_global 中国电信香港的也是这样，内地查不到 https://t.co/JX8PPRq0AM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114266747306135552",
+            "3_2114266747301945344",
+            "3_2114266747314618368"
+          ]
+        },
+        "author_id": "420175982",
+        "conversation_id": "2114266839513813186",
+        "created_at": "2026-10-25T08:04:30.000Z",
+        "display_text_range": [
+          0,
+          148
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T09:04:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114266839513813186"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cdO0IAtcuq",
+              "end": 172,
+              "expanded_url": "https://x.com/sino_go_global/status/2114266839513813186/photo/1",
+              "media_key": "3_2114266747306135552",
+              "start": 149,
+              "url": "https://t.co/cdO0IAtcuq"
+            },
+            {
+              "display_url": "pic.x.com/cdO0IAtcuq",
+              "end": 172,
+              "expanded_url": "https://x.com/sino_go_global/status/2114266839513813186/photo/1",
+              "media_key": "3_2114266747301945344",
+              "start": 149,
+              "url": "https://t.co/cdO0IAtcuq"
+            },
+            {
+              "display_url": "pic.x.com/cdO0IAtcuq",
+              "end": 172,
+              "expanded_url": "https://x.com/sino_go_global/status/2114266839513813186/photo/1",
+              "media_key": "3_2114266747314618368",
+              "start": 149,
+              "url": "https://t.co/cdO0IAtcuq"
+            },
+            {
+              "display_url": "x.com/sino_go_global…",
+              "end": 196,
+              "expanded_url": "https://twitter.com/sino_go_global/status/2113916968269136268",
+              "start": 173,
+              "url": "https://t.co/mqzJE9xNJW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114266839513813186",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114266747306135552"
+          },
+          {
+            "media_key": "3_2114266747301945344"
+          },
+          {
+            "media_key": "3_2114266747314618368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 319,
+                "start": 315,
+                "tag": "月神卡"
+              }
+            ]
+          },
+          "text": "卧槽！月神卡这个内地号，内地居然查不到实名记录？！ 🤯\n\n昨天聊「防开盒」，评论区一堆老哥反驳：内地号码都要实名，怎么可能查不到？\n\n问题是，我还真亲自查过啊！\n\n① 内地联通营业厅： 工作人员在系统里查不到这个副号的实名信息。\n\n② 工信部「一证通查」： 使用这个手机号去验证查询失败！\n\nps 月神卡一开始实名， 我自拍没过，最后还专门跑去香港线下处理的，我很清楚提交了实名信息。\n\n但是，开卡需要实名 ≠ 内地渠道能查到实名。\n\n这种副号拿来隔离内地主力手机号，确实有一定价值和玩法。\n\n有不同实测的老哥欢迎来补充 DP\n\n我是浪险，平时就爱挖香港手机号、港美卡和跨境数字工具的冷门玩法。感兴趣欢迎关注，继续一起折腾！ 🤣\n#月神卡"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 8317,
+          "like_count": 30,
+          "quote_count": 1,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113916968269136268",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "卧槽！月神卡这个内地号，内地居然查不到实名记录？！ 🤯\n\n昨天聊「防开盒」，评论区一堆老哥反驳：内地号码都要实名，怎么可能查不到？\n\n问题是，我还真亲自查过啊！\n\n① 内地联通营业厅： 工作人员在系统里查不到这个副号的实名信息。\n\n② 工信部「一证通查」： 使用这个手机号去验证查询失败！\n\nps https://t.co/cdO0IAtcuq https://t.co/mqzJE9xNJW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114315357209104701",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2638,
+          "following_count": 603,
+          "like_count": 4567,
+          "listed_count": 5,
+          "media_count": 219,
+          "tweet_count": 1924
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-24T08:44:51.000Z",
+        "description": "一个普通人的出海·资金经验，来抄作业！\n\n🌏 13年卡友｜有HKID｜美区ITIN云居民\n🇭🇰 19家港卡｜🇺🇸 美卡｜💳 U卡｜📱 eSIM\n📈 嘉信理财 · IBKR 盈透， 美股券商实测·技巧\n\n🔥 干货｜技巧｜羊毛福利，关注不错过👉",
+        "id": "420175982",
+        "is_identity_verified": true,
+        "location": "HONGKONG",
+        "most_recent_tweet_id": "2114312035341340872",
+        "name": "浪险 | 出海基建·港美卡·云居民",
+        "pinned_tweet_id": "2066135815902892099",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/420175982/1792836090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/718712613312401408/34aMMQ9T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12172,
+          "following_count": 720,
+          "like_count": 8847,
+          "listed_count": 68,
+          "media_count": 550,
+          "tweet_count": 5382
+        },
+        "url": "",
+        "username": "sino_go_global",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

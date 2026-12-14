@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2115091419979522272",
+    "created_at": "2026-10-27T15:35:13.000Z",
+    "display_text_range": [
+      12,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T16:35:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115105043393417332"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1760890372585037824",
+          "start": 0,
+          "username": "puddings00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115105043393417332",
+    "in_reply_to_user_id": "1760890372585037824",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115091419979522272",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@puddings00 那我要给你土豆泥蘸炸西红柿了（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2115091393349656577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpQaoAXoAEbf9v.jpg",
+        "width": 2304
+      },
+      {
+        "height": 1048,
+        "media_key": "3_2115091413184425984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVpQbx5WMAAROAw.jpg",
+        "width": 1048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2115091419979522272",
+        "created_at": "2026-10-27T15:35:13.000Z",
+        "display_text_range": [
+          12,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T16:35:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115105043393417332"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1760890372585037824",
+              "start": 0,
+              "username": "puddings00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115105043393417332",
+        "in_reply_to_user_id": "1760890372585037824",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115091419979522272",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@puddings00 那我要给你土豆泥蘸炸西红柿了（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115091393349656577",
+            "3_2115091413184425984"
+          ]
+        },
+        "author_id": "1760890372585037824",
+        "conversation_id": "2115091419979522272",
+        "created_at": "2026-10-27T14:41:05.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T15:41:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115091419979522272"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r1OHmtP4H1",
+              "end": 184,
+              "expanded_url": "https://x.com/puddings00/status/2115091419979522272/photo/1",
+              "media_key": "3_2115091393349656577",
+              "start": 161,
+              "url": "https://t.co/r1OHmtP4H1"
+            },
+            {
+              "display_url": "pic.x.com/r1OHmtP4H1",
+              "end": 184,
+              "expanded_url": "https://x.com/puddings00/status/2115091419979522272/photo/1",
+              "media_key": "3_2115091413184425984",
+              "start": 161,
+              "url": "https://t.co/r1OHmtP4H1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115091419979522272",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2115091393349656577"
+          },
+          {
+            "media_key": "3_2115091413184425984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "布丁の自我介绍🩷\n\n19岁 & 身高157 & 体重38kg\n在沈阳的某个小窝\n\n爱吃土豆和西红柿🍅 怎么做都好吃🤤\n喜欢打扮自己、逛街\n布丁是个温柔可爱、很好相处的人哦(⁠ʘ⁠ᴗ⁠ʘ⁠✿⁠)\n比较社恐，但是熟悉了就会放得开啦～\n\n布丁没有OD和伤害自己的行为哦\n\n可以接线下（纯绿、半绿、非绿都可以哦）\n有需要的话可以过🚪问布丁哇～\n记得备注联系方式不然布丁不知道你是谁👉👈\n不是女孩子哦😶\n\n下面是布丁的可爱照片和可以投喂的赞赏码🥺"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 247,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "布丁の自我介绍🩷\n\n19岁 &amp; 身高157 &amp; 体重38kg\n在沈阳的某个小窝\n\n爱吃土豆和西红柿🍅 怎么做都好吃🤤\n喜欢打扮自己、逛街\n布丁是个温柔可爱、很好相处的人哦(⁠ʘ⁠ᴗ⁠ʘ⁠✿⁠)\n比较社恐，但是熟悉了就会放得开啦～\n\n布丁没有OD和伤害自己的行为哦\n\n可以接线下（纯绿、半绿、非绿都可以哦） https://t.co/r1OHmtP4H1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2115105043393417332",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2749,
+          "following_count": 604,
+          "like_count": 4584,
+          "listed_count": 5,
+          "media_count": 225,
+          "tweet_count": 1969
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-23T04:52:48.000Z",
+        "description": "🌈童话说雨后会有一道彩虹 我看见希望闪耀在虹之间｜zh-CN&en-US｜希望你可以喜欢我哦🍬｜三坑｜小只软妹🎀｜Les🩷｜永远18(⁠≧⁠▽⁠≦)｜infp-t｜喜欢贴贴🌟｜喜欢好吃的🤤｜变得越来越可爱啦🥰｜同频小可爱欢迎互fo喵🐢♥️｜好友位🚪198｜",
+        "id": "1760890372585037824",
+        "is_identity_verified": false,
+        "location": "In your heart♥️",
+        "most_recent_tweet_id": "2115100099902611619",
+        "name": "†布丁喵呜🍮†",
+        "pinned_tweet_id": "2115091419979522272",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1760890372585037824/1743136785",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114985950228963328/3cCFnt71_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5234,
+          "following_count": 487,
+          "like_count": 9580,
+          "listed_count": 13,
+          "media_count": 867,
+          "tweet_count": 6475
+        },
+        "url": "",
+        "username": "puddings00",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

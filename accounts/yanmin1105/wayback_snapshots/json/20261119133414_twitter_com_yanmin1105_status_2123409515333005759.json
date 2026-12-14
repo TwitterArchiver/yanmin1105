@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2123061684449452486",
+    "created_at": "2026-11-19T13:34:14.000Z",
+    "display_text_range": [
+      16,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T14:34:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123409515333005759"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "420175982",
+          "start": 0,
+          "username": "sino_go_global"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123409515333005759",
+    "in_reply_to_user_id": "420175982",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123061684449452486",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sino_go_global 给我秒拒了（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2123060870519652352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXagnP_bAAAOycc.jpg",
+        "width": 1084
+      },
+      {
+        "height": 194,
+        "media_key": "3_2123060878128115712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXagnsVa8AAPPjN.jpg",
+        "width": 1102
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2123061684449452486",
+        "created_at": "2026-11-19T13:34:14.000Z",
+        "display_text_range": [
+          16,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T14:34:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123409515333005759"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "420175982",
+              "start": 0,
+              "username": "sino_go_global"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123409515333005759",
+        "in_reply_to_user_id": "420175982",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123061684449452486",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sino_go_global 给我秒拒了（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123060870519652352",
+            "3_2123060878128115712"
+          ]
+        },
+        "author_id": "420175982",
+        "conversation_id": "2123061684449452486",
+        "created_at": "2026-11-18T14:32:04.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T15:30:52.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123061379301294190",
+          "2123061684449452486"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sino_go_global…",
+              "end": 93,
+              "expanded_url": "https://x.com/sino_go_global/status/2123026851975102950",
+              "start": 70,
+              "url": "https://t.co/ElwZb1DHb0"
+            },
+            {
+              "display_url": "pic.x.com/p9WPTkLagZ",
+              "end": 176,
+              "expanded_url": "https://x.com/sino_go_global/status/2123061684449452486/photo/1",
+              "media_key": "3_2123060870519652352",
+              "start": 153,
+              "url": "https://t.co/p9WPTkLagZ"
+            },
+            {
+              "display_url": "pic.x.com/p9WPTkLagZ",
+              "end": 176,
+              "expanded_url": "https://x.com/sino_go_global/status/2123061684449452486/photo/2",
+              "media_key": "3_2123060878128115712",
+              "start": 153,
+              "url": "https://t.co/p9WPTkLagZ"
+            },
+            {
+              "display_url": "x.com/sino_go_global…",
+              "end": 200,
+              "expanded_url": "https://twitter.com/sino_go_global/status/2123026851975102950",
+              "start": 177,
+              "url": "https://t.co/eXZKf0wjU9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123061684449452486",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123060870519652352"
+          },
+          {
+            "media_key": "3_2123060878128115712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "hashtags": [
+              {
+                "end": 408,
+                "start": 405,
+                "tag": "中行"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "x.com/sino_go_global…",
+                "end": 93,
+                "expanded_url": "https://x.com/sino_go_global/status/2123026851975102950",
+                "start": 70,
+                "url": "https://t.co/N6Zyz8umZi"
+              }
+            ]
+          },
+          "text": "📢📢📢 ⚠️ 中行的这波放水，还没关闸，有需速冲😳😳😳\n\n评论区很多人问，统一回答下：\n1、根据大家上车下卡，是线条小狗这款有水，别选错卡\nhttps://t.co/N6Zyz8umZi\n\n2、这次放水主要降低门槛很好下卡，卡片不是那种高等级权益卡。每次放水的情况不同\n3、这次尤其适合原来想申请中行的人\n4、银行放水是有时间限制，所以有需求尽快上车\n5、如果你对放水有疑义，请看图片和评论区😄\n6、注意，信用卡申请都会查询人行征信，除非你懂卡贷后等技术，我也不是建议上来没需求胡乱冲哈\n7、中行卡多卡是共享额度，不过有卡槽也是参加活动也不错，如果比如昨天那波-40 羊毛，多卡可以多撸\n\n如果你问什么是放水，你看图片这还不算放水吗，哈哈。😆\n\n当然，任何放水都不能保证 100%下卡的，请做好研究评估🫡🫡🫡\n\n我原来国内卡老用户，目前还持有 20 行卡类授信 250w+，情况还算了解，有问题可以问我🫡🫡\n\n#中行"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 46,
+          "impression_count": 37925,
+          "like_count": 37,
+          "quote_count": 2,
+          "reply_count": 25,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123026851975102950",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "📢📢📢 ⚠️ 中行的这波放水，还没关闸，有需速冲😳😳😳\n\n评论区很多人问，统一回答下：\n1、根据大家上车下卡，是线条小狗这款有水，别选错卡\nhttps://t.co/ElwZb1DHb0\n\n2、这次放水主要降低门槛很好下卡，卡片不是那种高等级权益卡。每次放水的情况不同\n3、这次尤其适合原来想申请中行的人 https://t.co/p9WPTkLagZ https://t.co/eXZKf0wjU9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2123409515333005759",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2831,
+          "following_count": 634,
+          "like_count": 4695,
+          "listed_count": 6,
+          "media_count": 244,
+          "tweet_count": 2053
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-11-24T08:44:51.000Z",
+        "description": "一个普通人的(出海·资金)经验，来抄作业！\n\n🌏 13年卡友｜有HKID｜美区云居民\n🇭🇰 19家港卡｜🇺🇸 美卡｜💳 U卡｜📱 eSIM · 果粉\n📈 嘉信理财 · IBKR盈透 · 0损出入金\n\n🔥 干货｜技巧｜羊毛福利，关注不错过👉",
+        "id": "420175982",
+        "is_identity_verified": true,
+        "location": "BEIJING",
+        "most_recent_tweet_id": "2123401237018341779",
+        "name": "浪险 | 出海基建·港美卡·云居民",
+        "pinned_tweet_id": "2066135815902892099",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/420175982/1792836090",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/718712613312401408/34aMMQ9T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14472,
+          "following_count": 798,
+          "like_count": 10639,
+          "listed_count": 80,
+          "media_count": 696,
+          "tweet_count": 6920
+        },
+        "url": "",
+        "username": "sino_go_global",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

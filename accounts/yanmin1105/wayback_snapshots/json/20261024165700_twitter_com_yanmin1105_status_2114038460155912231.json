@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114005542377312433",
+    "created_at": "2026-10-24T16:57:00.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T17:57:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114038460155912231"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1775715233371410432",
+          "start": 0,
+          "username": "youyuy88"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114038460155912231",
+    "in_reply_to_user_id": "1775715233371410432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114005542377312433",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@youyuy88 伴X染色体隐性遗传（）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1057,
+        "media_key": "3_2114005527693082625",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVZ007NbwAE42Xd.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114005542377312433",
+        "created_at": "2026-10-24T16:57:00.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T17:57:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114038460155912231"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1775715233371410432",
+              "start": 0,
+              "username": "youyuy88"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114038460155912231",
+        "in_reply_to_user_id": "1775715233371410432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114005542377312433",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@youyuy88 伴X染色体隐性遗传（）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114005527693082625"
+          ]
+        },
+        "author_id": "1775715233371410432",
+        "conversation_id": "2114005542377312433",
+        "created_at": "2026-10-24T14:46:12.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T15:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114005542377312433"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dLevDbq5ak",
+              "end": 34,
+              "expanded_url": "https://x.com/youyuy88/status/2114005542377312433/photo/1",
+              "media_key": "3_2114005527693082625",
+              "start": 11,
+              "url": "https://t.co/dLevDbq5ak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114005542377312433",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114005527693082625"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2994,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "女娲后人，传女不传男 https://t.co/dLevDbq5ak"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114038460155912231",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2636,
+          "following_count": 601,
+          "like_count": 4564,
+          "listed_count": 5,
+          "media_count": 218,
+          "tweet_count": 1921
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2008452174083485698/WaDlss-k_bigger.jpg",
+          "description": "KITE AI",
+          "url": "https://twitter.com/GoKiteAI",
+          "user_id": [
+            "1841881477371592704"
+          ]
+        },
+        "created_at": "2024-04-04T02:41:29.000Z",
+        "description": "互联网重度玩家、币圈实事、资金流温度及风险提醒！",
+        "id": "1775715233371410432",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114034432604561499",
+        "name": "陈有鱼",
+        "pinned_tweet_id": "2062548338621505911",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103668810289160192/KkzVsZFm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31851,
+          "following_count": 7164,
+          "like_count": 73,
+          "listed_count": 139,
+          "media_count": 3293,
+          "tweet_count": 3874
+        },
+        "url": "",
+        "username": "youyuy88",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

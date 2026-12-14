@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2124056477656903982",
+    "created_at": "2026-11-21T12:11:50.000Z",
+    "display_text_range": [
+      10,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T13:11:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124113557369614712"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2081202468592230400",
+          "start": 0,
+          "username": "Cazima_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124113557369614712",
+    "in_reply_to_user_id": "2081202468592230400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124113226623524872",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Cazima_1 WE可以匹配酒店的会籍（但是好多是万事网联专享）"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2188,
+        "media_key": "3_2124113199557640193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpds3JaAAEp9N2.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2124056477656903982",
+        "created_at": "2026-11-21T12:11:50.000Z",
+        "display_text_range": [
+          10,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:11:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124113557369614712"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2081202468592230400",
+              "start": 0,
+              "username": "Cazima_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124113557369614712",
+        "in_reply_to_user_id": "2081202468592230400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124113226623524872",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Cazima_1 WE可以匹配酒店的会籍（但是好多是万事网联专享）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124113199557640193"
+          ]
+        },
+        "author_id": "2081202468592230400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2124056477656903982",
+        "created_at": "2026-11-21T12:10:31.000Z",
+        "display_text_range": [
+          12,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:10:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124113226623524872"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GEUehfs4K9",
+              "end": 90,
+              "expanded_url": "https://x.com/Cazima_1/status/2124113226623524872/photo/1",
+              "media_key": "3_2124113199557640193",
+              "start": 67,
+              "url": "https://t.co/GEUehfs4K9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124113226623524872",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124113199557640193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124105019532394962",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 国内卡等级竟然有用还是挺震惊的，这一张 infinite 一张 world elite 我愣是没发现半点用处 https://t.co/GEUehfs4K9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2124113557369614712",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2834,
+          "following_count": 633,
+          "like_count": 4697,
+          "listed_count": 6,
+          "media_count": 245,
+          "tweet_count": 2066
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T02:20:40.000Z",
+        "description": "推特新人(?) § 似乎不介意任何话题 § 淳朴善良不troll § 好想吃氯硝西泮(?) §🌹 § 头像偷的 @susudust",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 56,
+                "username": "susudust"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/cazima",
+                "end": 23,
+                "expanded_url": "http://t.me/cazima",
+                "start": 0,
+                "url": "https://t.co/BlYv1qelo8"
+              }
+            ]
+          }
+        },
+        "id": "2081202468592230400",
+        "is_identity_verified": false,
+        "location": "?",
+        "most_recent_tweet_id": "2124113226623524872",
+        "name": "Cazima",
+        "pinned_tweet_id": "2082064650498416695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081202468592230400/1785169995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081204773672595456/w7Zk7rtg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 45,
+          "following_count": 87,
+          "like_count": 1784,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 519
+        },
+        "url": "https://t.co/BlYv1qelo8",
+        "username": "Cazima_1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

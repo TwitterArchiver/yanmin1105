@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2115294159385043067",
+    "created_at": "2026-10-28T10:09:17.000Z",
+    "display_text_range": [
+      19,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T11:09:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115385408230178921"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2089157221678829568",
+          "start": 0,
+          "username": "Anaim4l4"
+        },
+        {
+          "end": 18,
+          "id": "1100404140340011012",
+          "start": 10,
+          "username": "heyzcxa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115385408230178921",
+    "in_reply_to_user_id": "2089157221678829568",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115384338871464289",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Anaim4l4 @heyzcxa 澳门版是充10，港版是50"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2115294159385043067",
+        "created_at": "2026-10-28T10:09:17.000Z",
+        "display_text_range": [
+          19,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:09:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115385408230178921"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2089157221678829568",
+              "start": 0,
+              "username": "Anaim4l4"
+            },
+            {
+              "end": 18,
+              "id": "1100404140340011012",
+              "start": 10,
+              "username": "heyzcxa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115385408230178921",
+        "in_reply_to_user_id": "2089157221678829568",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115384338871464289",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Anaim4l4 @heyzcxa 澳门版是充10，港版是50"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089157221678829568",
+        "conversation_id": "2115294159385043067",
+        "created_at": "2026-10-28T10:05:02.000Z",
+        "display_text_range": [
+          21,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T11:05:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115384338871464289"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1100404140340011012",
+              "start": 0,
+              "username": "heyzcxa"
+            },
+            {
+              "end": 20,
+              "id": "1904539885769457665",
+              "start": 9,
+              "username": "yanmin1105"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115384338871464289",
+        "in_reply_to_user_id": "1100404140340011012",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115302683783602233",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@heyzcxa @yanmin1105 每半年冲10"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2115385408230178921",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2750,
+          "following_count": 606,
+          "like_count": 4586,
+          "listed_count": 5,
+          "media_count": 228,
+          "tweet_count": 1977
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T01:08:13.000Z",
+        "description": "",
+        "id": "2089157221678829568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115384948010229783",
+        "name": "Anai",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089157387920056320/H8DlRZVJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 7,
+          "like_count": 83,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 4
+        },
+        "url": "",
+        "username": "Anaim4l4",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-02-26T14:36:06.000Z",
+        "description": "Ha,ha",
+        "id": "1100404140340011012",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115358544216125772",
+        "name": "ZCX",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1100404368388481024/LLaz9Xs4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 74,
+          "like_count": 141,
+          "listed_count": 0,
+          "media_count": 31,
+          "tweet_count": 302
+        },
+        "url": "",
+        "username": "heyzcxa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

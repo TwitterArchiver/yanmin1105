@@ -1,0 +1,162 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114348388561104896"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114348401391497546",
+    "created_at": "2026-10-25T13:28:36.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T14:28:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114348401391497546"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/bdAywzNO07",
+          "end": 129,
+          "expanded_url": "https://x.com/yanmin1105/status/2114348401391497546/photo/1",
+          "media_key": "3_2114348388561104896",
+          "start": 106,
+          "url": "https://t.co/bdAywzNO07"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114348401391497546",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114348388561104896"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "【库存速报】\n截止2026.10.25 PM21:15\n\n无包装大湾区蓝卡 剩余 35 张（137CNY/张）\n有包装大湾区蓝卡 剩余 7 张（155CNY/张）\n\n以上均为老版本大湾区蓝卡，可以直接在内地激活\n\n大湾区蓝卡兼顾保号和使用，特有的漫游网络和赠送的通话时长使其备受青睐，且自身卡内带有100HKD余额，经济使用，快来选购吧\n\n购买请私聊并仔细阅读主页置顶推文"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "【库存速报】\n截止2026.10.25 PM21:15\n\n无包装大湾区蓝卡 剩余 35 张（137CNY/张）\n有包装大湾区蓝卡 剩余 7 张（155CNY/张）\n\n以上均为老版本大湾区蓝卡，可以直接在内地激活 https://t.co/bdAywzNO07"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2114348388561104896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVesqDeasAAaUai.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114348388561104896"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114348401391497546",
+        "created_at": "2026-10-25T13:28:36.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T14:28:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114348401391497546"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bdAywzNO07",
+              "end": 129,
+              "expanded_url": "https://x.com/yanmin1105/status/2114348401391497546/photo/1",
+              "media_key": "3_2114348388561104896",
+              "start": 106,
+              "url": "https://t.co/bdAywzNO07"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114348401391497546",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114348388561104896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "【库存速报】\n截止2026.10.25 PM21:15\n\n无包装大湾区蓝卡 剩余 35 张（137CNY/张）\n有包装大湾区蓝卡 剩余 7 张（155CNY/张）\n\n以上均为老版本大湾区蓝卡，可以直接在内地激活\n\n大湾区蓝卡兼顾保号和使用，特有的漫游网络和赠送的通话时长使其备受青睐，且自身卡内带有100HKD余额，经济使用，快来选购吧\n\n购买请私聊并仔细阅读主页置顶推文"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "【库存速报】\n截止2026.10.25 PM21:15\n\n无包装大湾区蓝卡 剩余 35 张（137CNY/张）\n有包装大湾区蓝卡 剩余 7 张（155CNY/张）\n\n以上均为老版本大湾区蓝卡，可以直接在内地激活 https://t.co/bdAywzNO07"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114348401391497546",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2639,
+          "following_count": 603,
+          "like_count": 4568,
+          "listed_count": 5,
+          "media_count": 220,
+          "tweet_count": 1929
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

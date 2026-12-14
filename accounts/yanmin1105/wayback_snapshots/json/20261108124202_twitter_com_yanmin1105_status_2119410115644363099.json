@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2119410115644363099",
+    "created_at": "2026-11-08T12:42:02.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:42:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119410115644363099"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "164263382",
+          "start": 3,
+          "username": "UNGeneva"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119410115644363099",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 286
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119188538864410725",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @UNGeneva: Love is love. For everyone, everywhere. \n\nNo one should be denied health care because of who they are or who they love. \n\nA #…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 680,
+        "media_key": "3_2119188536981110784",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWjevxbWwAAuVhZ.jpg",
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2119410115644363099",
+        "created_at": "2026-11-08T12:42:02.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:42:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119410115644363099"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "164263382",
+              "start": 3,
+              "username": "UNGeneva"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119410115644363099",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 286
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119188538864410725",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @UNGeneva: Love is love. For everyone, everywhere. \n\nNo one should be denied health care because of who they are or who they love. \n\nA #…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119188536981110784"
+          ]
+        },
+        "author_id": "164263382",
+        "conversation_id": "2119188538864410725",
+        "created_at": "2026-11-07T22:01:34.000Z",
+        "display_text_range": [
+          0,
+          186
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T23:01:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119188538864410725"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 137,
+              "start": 124,
+              "tag": "FreeAndEqual"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "buff.ly/r5PP9w4",
+              "end": 186,
+              "expanded_url": "https://buff.ly/r5PP9w4",
+              "start": 163,
+              "title": "UN Free & Equal",
+              "unwound_url": "https://www.unfe.org/?utm_content=bufferd1369&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer",
+              "url": "https://t.co/LAeEXMuKBS"
+            },
+            {
+              "display_url": "pic.x.com/lHj5r32rBp",
+              "end": 210,
+              "expanded_url": "https://x.com/UNGeneva/status/2119188538864410725/photo/1",
+              "media_key": "3_2119188536981110784",
+              "start": 187,
+              "url": "https://t.co/lHj5r32rBp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119188538864410725",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2119188536981110784"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 77,
+          "impression_count": 31998,
+          "like_count": 1389,
+          "quote_count": 28,
+          "reply_count": 89,
+          "retweet_count": 286
+        },
+        "reply_settings": "everyone",
+        "text": "Love is love. For everyone, everywhere. \n\nNo one should be denied health care because of who they are or who they love. \n\nA #FreeAndEqual world is possible! 🏳️‍🌈\n\nhttps://t.co/LAeEXMuKBS https://t.co/lHj5r32rBp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2119410115644363099",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2794,
+          "following_count": 624,
+          "like_count": 4656,
+          "listed_count": 5,
+          "media_count": 237,
+          "tweet_count": 2022
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-08T12:55:16.000Z",
+        "description": "🇺🇳 Working for peace, rights and wellbeing since 1945. https://t.co/g6UX8cjl52. Account managed by the UN Information Service (UNIS) Geneva.",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/ungeneva",
+                "end": 78,
+                "expanded_url": "https://linktr.ee/ungeneva",
+                "start": 55,
+                "url": "https://t.co/g6UX8cjl52"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ungeneva.org",
+                "end": 23,
+                "expanded_url": "http://ungeneva.org",
+                "start": 0,
+                "url": "https://t.co/R50mchyWGa"
+              }
+            ]
+          }
+        },
+        "id": "164263382",
+        "is_identity_verified": false,
+        "location": "Geneva, Switzerland",
+        "most_recent_tweet_id": "2119369663968637176",
+        "name": "United Nations Geneva",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/164263382/1603703369",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/946007309700026369/irHahUwS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3386432,
+          "following_count": 2235,
+          "like_count": 27089,
+          "listed_count": 3893,
+          "media_count": 60108,
+          "tweet_count": 89897
+        },
+        "url": "https://t.co/R50mchyWGa",
+        "username": "UNGeneva",
+        "verified": true,
+        "verified_type": "government"
+      }
+    ]
+  }
+}

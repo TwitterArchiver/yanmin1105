@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2124134190912622749",
+    "created_at": "2026-11-21T15:15:44.000Z",
+    "display_text_range": [
+      41,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:15:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124159835742827003"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1518563593767161857",
+          "start": 0,
+          "username": "dechuanyusanjia"
+        },
+        {
+          "end": 23,
+          "id": "2052994018490118144",
+          "start": 17,
+          "username": "dzlwi"
+        },
+        {
+          "end": 40,
+          "id": "943439286287851520",
+          "start": 24,
+          "username": "KagurazakaChiwa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124159835742827003",
+    "in_reply_to_user_id": "1518563593767161857",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124158045072838842",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dechuanyusanjia @dzlwi @KagurazakaChiwa 集邮一般收的是信销和好品，一般不会收水洗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2124134190912622749",
+        "created_at": "2026-11-21T15:15:44.000Z",
+        "display_text_range": [
+          41,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124159835742827003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1518563593767161857",
+              "start": 0,
+              "username": "dechuanyusanjia"
+            },
+            {
+              "end": 23,
+              "id": "2052994018490118144",
+              "start": 17,
+              "username": "dzlwi"
+            },
+            {
+              "end": 40,
+              "id": "943439286287851520",
+              "start": 24,
+              "username": "KagurazakaChiwa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124159835742827003",
+        "in_reply_to_user_id": "1518563593767161857",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124158045072838842",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dechuanyusanjia @dzlwi @KagurazakaChiwa 集邮一般收的是信销和好品，一般不会收水洗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1518563593767161857",
+        "conversation_id": "2124134190912622749",
+        "created_at": "2026-11-21T15:08:37.000Z",
+        "display_text_range": [
+          36,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:08:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124158045072838842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2052994018490118144",
+              "start": 0,
+              "username": "dzlwi"
+            },
+            {
+              "end": 18,
+              "id": "1904539885769457665",
+              "start": 7,
+              "username": "yanmin1105"
+            },
+            {
+              "end": 35,
+              "id": "943439286287851520",
+              "start": 19,
+              "username": "KagurazakaChiwa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124158045072838842",
+        "in_reply_to_user_id": "2052994018490118144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124142063998611656",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dzlwi @yanmin1105 @KagurazakaChiwa 买有效邮票的话直接去邮局就好了啊，这些是集邮的人爱买的，集邮一般会特意选择已经使用过的邮票hhh，算是一种惯例"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2124159835742827003",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2834,
+          "following_count": 634,
+          "like_count": 4700,
+          "listed_count": 6,
+          "media_count": 245,
+          "tweet_count": 2069
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-25T12:12:45.000Z",
+        "description": "Après moi, le déluge\n头像@_yuluo_05\n\n没有门槛可以随缘私信扩列，实在想给那就520",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 23,
+                "username": "_yuluo_05"
+              }
+            ]
+          }
+        },
+        "id": "1518563593767161857",
+        "is_identity_verified": false,
+        "location": "亚特兰蒂斯",
+        "most_recent_tweet_id": "2124158045072838842",
+        "name": "神楽坂鹤若",
+        "pinned_tweet_id": "2060369911885820057",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1518563593767161857/1652014732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1844967568718827520/Wq_0Umwb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 857,
+          "like_count": 49796,
+          "listed_count": 4,
+          "media_count": 165,
+          "tweet_count": 3081
+        },
+        "url": "",
+        "username": "dechuanyusanjia",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-09T06:08:29.000Z",
+        "description": "HIT student/isnowmiku@gmail.com/\nAll welcome…But no illegal content,please./Accept PM on telegram",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/dzlwi",
+                "end": 23,
+                "expanded_url": "http://t.me/dzlwi",
+                "start": 0,
+                "url": "https://t.co/Kv9yxiWukq"
+              }
+            ]
+          }
+        },
+        "id": "2052994018490118144",
+        "is_identity_verified": false,
+        "location": "Harbin，China",
+        "most_recent_tweet_id": "2124143875086528839",
+        "name": "冬之泪-windy",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052994018490118144/1778767228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122982969111658497/FDZqZMNQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57,
+          "following_count": 165,
+          "like_count": 3646,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 900
+        },
+        "url": "https://t.co/Kv9yxiWukq",
+        "username": "dzlwi",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-20T11:13:48.000Z",
+        "description": "岚过天卿",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.kagurazakasenba.com",
+                "end": 23,
+                "expanded_url": "https://blog.kagurazakasenba.com",
+                "start": 0,
+                "url": "https://t.co/1V6Dtsg7aQ"
+              }
+            ]
+          }
+        },
+        "id": "943439286287851520",
+        "is_identity_verified": false,
+        "location": "尖沙咀",
+        "most_recent_tweet_id": "2124143077308977432",
+        "name": "🌸❀神楽坂　千羽✿💮",
+        "pinned_tweet_id": "2123604167755431960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/943439286287851520/1795092042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118935800100663296/ExUxOq58_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3861,
+          "following_count": 6700,
+          "like_count": 135629,
+          "listed_count": 8,
+          "media_count": 2602,
+          "tweet_count": 40734
+        },
+        "url": "https://t.co/1V6Dtsg7aQ",
+        "username": "KagurazakaChiwa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

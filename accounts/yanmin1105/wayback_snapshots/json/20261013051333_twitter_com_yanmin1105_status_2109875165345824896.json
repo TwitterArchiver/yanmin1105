@@ -1,0 +1,395 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109875156105715712"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596731871232",
+          "name": "Banking - Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10044592030",
+          "name": "HSBC"
+        }
+      },
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "781974596148793345",
+          "name": "Business & finance"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Government",
+          "id": "857878257630195712",
+          "name": "Government"
+        }
+      }
+    ],
+    "conversation_id": "2109875165345824896",
+    "created_at": "2026-10-13T05:13:33.000Z",
+    "display_text_range": [
+      0,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T06:13:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109875165345824896"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "description": "HSBC Hong Kong offers a range of bank accounts with 24/7 online banking services for investments, insurance, credit cards, loans, mortgages and savings.",
+          "display_url": "hsbc.com.hk",
+          "end": 71,
+          "expanded_url": "https://www.hsbc.com.hk",
+          "images": [
+            {
+              "height": 1200,
+              "url": "https://pbs.twimg.com/news_img/2109875180541771776/x5pGGntr?format=jpg&name=orig",
+              "width": 1200
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2109875180541771776/x5pGGntr?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 48,
+          "status": 200,
+          "title": "HSBC Hong Kong - Accounts, Insurance, Credit Cards, Loans",
+          "unwound_url": "https://www.hsbc.com.hk",
+          "url": "https://t.co/QFP5fFE3Dw"
+        },
+        {
+          "display_url": "pic.x.com/rbAeg06L3y",
+          "end": 160,
+          "expanded_url": "https://x.com/yanmin1105/status/2109875165345824896/photo/1",
+          "media_key": "3_2109875156105715712",
+          "start": 137,
+          "url": "https://t.co/rbAeg06L3y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109875165345824896",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109875156105715712"
+      }
+    ],
+    "note_tweet": {
+      "entities": {
+        "mentions": [
+          {
+            "end": 405,
+            "id": "467368287",
+            "start": 400,
+            "username": "HSBC"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "hsbc.com.hk",
+            "end": 71,
+            "expanded_url": "http://www.hsbc.com.hk",
+            "start": 48,
+            "url": "https://t.co/YZIeAphmio"
+          }
+        ]
+      },
+      "text": "HSBC HK \n汇丰PLUS自动柜员机晶片卡（提款卡）\n\n「申请方式」\n于香港汇丰网上理财网站https://t.co/YZIeAphmio 下载申请表格并填写（需要已在银行留存签名）\n邮寄至香港汇丰客户服务部（九龙中央邮政总局信箱72677号）或交回任意一间香港的分行\n可选择邮寄至通信地址（可备注以挂号方式寄出）或在分行领取\n9.22表格寄达，卡片10.5自香港寄出，10.13妥收\n此卡需要密码函，通过致电香港汇丰并接收短信验证码激活\n\n这卡只能说年头不少，这个welcome paper是2013年10月的版本，此卡关联的是港元往来户口（该账户也用于支票等支付）\n不可绑定Apple Pay\n无法三要素支付（无cvv）\nHSBC HK流动理财应用程式无法查询到此卡\n无水波纹（不支持感应式支付）\n提款手续费比银联自动柜员机卡和Mastercard扣账卡都贵\n真是一个美丽又昂贵的废物（）\n\n@HSBC"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "HSBC HK \n汇丰PLUS自动柜员机晶片卡（提款卡）\n\n「申请方式」\n于香港汇丰网上理财网站https://t.co/QFP5fFE3Dw 下载申请表格并填写（需要已在银行留存签名）\n邮寄至香港汇丰客户服务部（九龙中央邮政总局信箱72677号）或交回任意一间香港的分行 https://t.co/rbAeg06L3y"
+  },
+  "errors": [
+    {
+      "detail": "Could not find user with entities.note.mentions.username: [467368287].",
+      "parameter": "entities.note.mentions.username",
+      "resource_id": "467368287",
+      "resource_type": "user",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "467368287"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2109875156105715712",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUfIRqAaYAAS0YU.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109875156105715712"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596731871232",
+              "name": "Banking - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044592030",
+              "name": "HSBC"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Government",
+              "id": "857878257630195712",
+              "name": "Government"
+            }
+          }
+        ],
+        "conversation_id": "2109875165345824896",
+        "created_at": "2026-10-13T05:13:33.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T06:13:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109875165345824896"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "HSBC Hong Kong offers a range of bank accounts with 24/7 online banking services for investments, insurance, credit cards, loans, mortgages and savings.",
+              "display_url": "hsbc.com.hk",
+              "end": 71,
+              "expanded_url": "https://www.hsbc.com.hk",
+              "images": [
+                {
+                  "height": 1200,
+                  "url": "https://pbs.twimg.com/news_img/2109875180541771776/x5pGGntr?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2109875180541771776/x5pGGntr?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 48,
+              "status": 200,
+              "title": "HSBC Hong Kong - Accounts, Insurance, Credit Cards, Loans",
+              "unwound_url": "https://www.hsbc.com.hk",
+              "url": "https://t.co/QFP5fFE3Dw"
+            },
+            {
+              "display_url": "pic.x.com/rbAeg06L3y",
+              "end": 160,
+              "expanded_url": "https://x.com/yanmin1105/status/2109875165345824896/photo/1",
+              "media_key": "3_2109875156105715712",
+              "start": 137,
+              "url": "https://t.co/rbAeg06L3y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109875165345824896",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109875156105715712"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 405,
+                "id": "467368287",
+                "start": 400,
+                "username": "HSBC"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "hsbc.com.hk",
+                "end": 71,
+                "expanded_url": "http://www.hsbc.com.hk",
+                "start": 48,
+                "url": "https://t.co/YZIeAphmio"
+              }
+            ]
+          },
+          "text": "HSBC HK \n汇丰PLUS自动柜员机晶片卡（提款卡）\n\n「申请方式」\n于香港汇丰网上理财网站https://t.co/YZIeAphmio 下载申请表格并填写（需要已在银行留存签名）\n邮寄至香港汇丰客户服务部（九龙中央邮政总局信箱72677号）或交回任意一间香港的分行\n可选择邮寄至通信地址（可备注以挂号方式寄出）或在分行领取\n9.22表格寄达，卡片10.5自香港寄出，10.13妥收\n此卡需要密码函，通过致电香港汇丰并接收短信验证码激活\n\n这卡只能说年头不少，这个welcome paper是2013年10月的版本，此卡关联的是港元往来户口（该账户也用于支票等支付）\n不可绑定Apple Pay\n无法三要素支付（无cvv）\nHSBC HK流动理财应用程式无法查询到此卡\n无水波纹（不支持感应式支付）\n提款手续费比银联自动柜员机卡和Mastercard扣账卡都贵\n真是一个美丽又昂贵的废物（）\n\n@HSBC"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "HSBC HK \n汇丰PLUS自动柜员机晶片卡（提款卡）\n\n「申请方式」\n于香港汇丰网上理财网站https://t.co/QFP5fFE3Dw 下载申请表格并填写（需要已在银行留存签名）\n邮寄至香港汇丰客户服务部（九龙中央邮政总局信箱72677号）或交回任意一间香港的分行 https://t.co/rbAeg06L3y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2109875165345824896",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2605,
+          "following_count": 597,
+          "like_count": 4528,
+          "listed_count": 6,
+          "media_count": 210,
+          "tweet_count": 1874
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

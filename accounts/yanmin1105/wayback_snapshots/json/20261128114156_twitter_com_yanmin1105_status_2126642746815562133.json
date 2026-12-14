@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126642578426908672",
+        "3_2126642578422738944",
+        "3_2126642578426880000",
+        "3_2126642578418528256"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2126642746815562133",
+    "created_at": "2026-11-28T11:41:56.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T12:41:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126642746815562133"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/f7Lo67fB9g",
+          "end": 95,
+          "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/1",
+          "media_key": "3_2126642578426908672",
+          "start": 72,
+          "url": "https://t.co/f7Lo67fB9g"
+        },
+        {
+          "display_url": "pic.x.com/f7Lo67fB9g",
+          "end": 95,
+          "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/2",
+          "media_key": "3_2126642578422738944",
+          "start": 72,
+          "url": "https://t.co/f7Lo67fB9g"
+        },
+        {
+          "display_url": "pic.x.com/f7Lo67fB9g",
+          "end": 95,
+          "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/3",
+          "media_key": "3_2126642578426880000",
+          "start": 72,
+          "url": "https://t.co/f7Lo67fB9g"
+        },
+        {
+          "display_url": "pic.x.com/f7Lo67fB9g",
+          "end": 95,
+          "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/4",
+          "media_key": "3_2126642578418528256",
+          "start": 72,
+          "url": "https://t.co/f7Lo67fB9g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126642746815562133",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126642578426908672"
+      },
+      {
+        "media_key": "3_2126642578422738944"
+      },
+      {
+        "media_key": "3_2126642578426880000"
+      },
+      {
+        "media_key": "3_2126642578418528256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "应该是首发吧\n\n汇丰中国 卓越理财借记卡\n\n周二申请换卡\n周六寄达（邮寄方式为约投挂号）\n\n整体设计与香港版高度相似\n\n制卡厂WS（郑州亿通） https://t.co/f7Lo67fB9g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2126642578426908672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNaKFtbUAA2E5f.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126642578422738944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNaKFsbsAAP_PA.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126642578426880000",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNaKFta4AAQc2y.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126642578418528256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYNaKFrbcAAjRIc.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126642578426908672",
+            "3_2126642578422738944",
+            "3_2126642578426880000",
+            "3_2126642578418528256"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126642746815562133",
+        "created_at": "2026-11-28T11:41:56.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:41:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126642746815562133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/f7Lo67fB9g",
+              "end": 95,
+              "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/1",
+              "media_key": "3_2126642578426908672",
+              "start": 72,
+              "url": "https://t.co/f7Lo67fB9g"
+            },
+            {
+              "display_url": "pic.x.com/f7Lo67fB9g",
+              "end": 95,
+              "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/2",
+              "media_key": "3_2126642578422738944",
+              "start": 72,
+              "url": "https://t.co/f7Lo67fB9g"
+            },
+            {
+              "display_url": "pic.x.com/f7Lo67fB9g",
+              "end": 95,
+              "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/3",
+              "media_key": "3_2126642578426880000",
+              "start": 72,
+              "url": "https://t.co/f7Lo67fB9g"
+            },
+            {
+              "display_url": "pic.x.com/f7Lo67fB9g",
+              "end": 95,
+              "expanded_url": "https://x.com/yanmin1105/status/2126642746815562133/photo/4",
+              "media_key": "3_2126642578418528256",
+              "start": 72,
+              "url": "https://t.co/f7Lo67fB9g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126642746815562133",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126642578426908672"
+          },
+          {
+            "media_key": "3_2126642578422738944"
+          },
+          {
+            "media_key": "3_2126642578426880000"
+          },
+          {
+            "media_key": "3_2126642578418528256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "应该是首发吧\n\n汇丰中国 卓越理财借记卡\n\n周二申请换卡\n周六寄达（邮寄方式为约投挂号）\n\n整体设计与香港版高度相似\n\n制卡厂WS（郑州亿通） https://t.co/f7Lo67fB9g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2126642746815562133",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2836,
+          "following_count": 637,
+          "like_count": 4702,
+          "listed_count": 6,
+          "media_count": 248,
+          "tweet_count": 2081
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

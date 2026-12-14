@@ -1,0 +1,222 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2127029569349964066",
+    "created_at": "2026-11-29T16:05:38.000Z",
+    "display_text_range": [
+      17,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:05:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127071494593495041"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "957935539293847552",
+          "start": 0,
+          "username": "yozakura_momij1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127071494593495041",
+    "in_reply_to_user_id": "957935539293847552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127067195327025339",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yozakura_momij1 我没有学信网啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2127029569349964066",
+        "created_at": "2026-11-29T16:05:38.000Z",
+        "display_text_range": [
+          17,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:05:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127071494593495041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "957935539293847552",
+              "start": 0,
+              "username": "yozakura_momij1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127071494593495041",
+        "in_reply_to_user_id": "957935539293847552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127067195327025339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yozakura_momij1 我没有学信网啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "957935539293847552",
+        "conversation_id": "2127029569349964066",
+        "created_at": "2026-11-29T15:48:33.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T16:48:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127067195327025339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127067195327025339",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127029569349964066",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 学信网怎么过"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2127071494593495041",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2847,
+          "following_count": 639,
+          "like_count": 4705,
+          "listed_count": 6,
+          "media_count": 250,
+          "tweet_count": 2085
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-01-29T11:16:44.000Z",
+        "description": "个人向：萌系/生活/旅行/梗图/集卡\n是小姑娘 力气很大 会哈气 想跟同类互关贴贴睡睡\n性格差致歉 建模一般致歉 经济困难致歉\n思维幼稚致歉 不当发言致歉 致歉一切喵",
+        "id": "957935539293847552",
+        "is_identity_verified": false,
+        "location": "常驻西安 江浙沪/大湾区随机刷新",
+        "most_recent_tweet_id": "2127067195327025339",
+        "name": "小白",
+        "pinned_tweet_id": "1924469183263518922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/957935539293847552/1718307958",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124014268693831680/CMooX0_N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20597,
+          "following_count": 1520,
+          "like_count": 54349,
+          "listed_count": 30,
+          "media_count": 1903,
+          "tweet_count": 23932
+        },
+        "url": "",
+        "username": "yozakura_momij1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

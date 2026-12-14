@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2119786851246731481",
+    "created_at": "2026-11-13T13:00:00.000Z",
+    "display_text_range": [
+      10,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T14:00:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121226572522991733"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2109820789218570240",
+          "start": 0,
+          "username": "mojoxzee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121226572522991733",
+    "in_reply_to_user_id": "2109820789218570240",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120003325328552300",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mojoxzee 我自己能有别的东西搞美国地址，不需要走转运"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2119786851246731481",
+        "created_at": "2026-11-13T13:00:00.000Z",
+        "display_text_range": [
+          10,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T14:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121226572522991733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2109820789218570240",
+              "start": 0,
+              "username": "mojoxzee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121226572522991733",
+        "in_reply_to_user_id": "2109820789218570240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120003325328552300",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mojoxzee 我自己能有别的东西搞美国地址，不需要走转运"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109820789218570240",
+        "conversation_id": "2119786851246731481",
+        "created_at": "2026-11-10T03:59:15.000Z",
+        "display_text_range": [
+          12,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T04:59:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120003325328552300"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120003325328552300",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 131,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119786851246731481",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 牛逼留国内地址对吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2121226572522991733",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2808,
+          "following_count": 634,
+          "like_count": 4690,
+          "listed_count": 5,
+          "media_count": 239,
+          "tweet_count": 2036
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T01:38:42.000Z",
+        "description": "时事分享。AI Bulider。也折腾 U卡 美卡。\n四持Claude ChatGPT Gemini Grok 订阅。\n当前关注 Horizon 项目：折腾 GrokBot 自主交易，训练中。\n个人站搭建中，未开放。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mojoai.cc",
+                "end": 23,
+                "expanded_url": "http://mojoai.cc",
+                "start": 0,
+                "url": "https://t.co/8q67JimO5c"
+              }
+            ]
+          }
+        },
+        "id": "2109820789218570240",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121214999591051393",
+        "name": "MOJO",
+        "pinned_tweet_id": "2120790244689949104",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109820789218570240/1791855706",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109823004339470336/ZGFZCsMW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1071,
+          "following_count": 1093,
+          "like_count": 357,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 797
+        },
+        "url": "https://t.co/8q67JimO5c",
+        "username": "mojoxzee",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118392276313640960",
+        "3_2118392276330450944"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2118392300867088895",
+    "created_at": "2026-11-05T17:17:37.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:17:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118392300867088895"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Y0qmByo0zy",
+          "end": 95,
+          "expanded_url": "https://x.com/yanmin1105/status/2118392300867088895/photo/1",
+          "media_key": "3_2118392276313640960",
+          "start": 72,
+          "url": "https://t.co/Y0qmByo0zy"
+        },
+        {
+          "display_url": "pic.x.com/Y0qmByo0zy",
+          "end": 95,
+          "expanded_url": "https://x.com/yanmin1105/status/2118392300867088895/photo/1",
+          "media_key": "3_2118392276330450944",
+          "start": 72,
+          "url": "https://t.co/Y0qmByo0zy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118392300867088895",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118392276313640960"
+      },
+      {
+        "media_key": "3_2118392276330450944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我现在要穷死了，我还需要6个🧱来批pulse\n但一时半会我掏不出来，有没有朋友能借我6个野生的🧱啊\n\n富邦香港还给我拒了，服了服了(*￣︿￣) https://t.co/Y0qmByo0zy"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2118392276313640960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYKjTSbEAAhgTM.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118392276330450944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWYKjTWbkAAdViE.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118392276313640960",
+            "3_2118392276330450944"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2118392300867088895",
+        "created_at": "2026-11-05T17:17:37.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:17:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118392300867088895"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y0qmByo0zy",
+              "end": 95,
+              "expanded_url": "https://x.com/yanmin1105/status/2118392300867088895/photo/1",
+              "media_key": "3_2118392276313640960",
+              "start": 72,
+              "url": "https://t.co/Y0qmByo0zy"
+            },
+            {
+              "display_url": "pic.x.com/Y0qmByo0zy",
+              "end": 95,
+              "expanded_url": "https://x.com/yanmin1105/status/2118392300867088895/photo/1",
+              "media_key": "3_2118392276330450944",
+              "start": 72,
+              "url": "https://t.co/Y0qmByo0zy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118392300867088895",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118392276313640960"
+          },
+          {
+            "media_key": "3_2118392276330450944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我现在要穷死了，我还需要6个🧱来批pulse\n但一时半会我掏不出来，有没有朋友能借我6个野生的🧱啊\n\n富邦香港还给我拒了，服了服了(*￣︿￣) https://t.co/Y0qmByo0zy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2118392300867088895",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2784,
+          "following_count": 617,
+          "like_count": 4651,
+          "listed_count": 5,
+          "media_count": 237,
+          "tweet_count": 2016
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

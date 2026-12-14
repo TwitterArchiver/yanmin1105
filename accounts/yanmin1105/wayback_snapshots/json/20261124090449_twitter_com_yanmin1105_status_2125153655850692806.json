@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2124056477656903982",
+    "created_at": "2026-11-24T09:04:49.000Z",
+    "display_text_range": [
+      20,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T10:04:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125153655850692806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1513035734844059649",
+          "start": 0,
+          "username": "Bingkler"
+        },
+        {
+          "end": 19,
+          "id": "2081202468592230400",
+          "start": 10,
+          "username": "Cazima_1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125153655850692806",
+    "in_reply_to_user_id": "1513035734844059649",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125152613541011634",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Bingkler @Cazima_1 天津没有反诈扫码"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2124056477656903982",
+        "created_at": "2026-11-24T09:04:49.000Z",
+        "display_text_range": [
+          20,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:04:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125153655850692806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1513035734844059649",
+              "start": 0,
+              "username": "Bingkler"
+            },
+            {
+              "end": 19,
+              "id": "2081202468592230400",
+              "start": 10,
+              "username": "Cazima_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125153655850692806",
+        "in_reply_to_user_id": "1513035734844059649",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125152613541011634",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Bingkler @Cazima_1 天津没有反诈扫码"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1513035734844059649",
+        "conversation_id": "2124056477656903982",
+        "created_at": "2026-11-24T09:00:41.000Z",
+        "display_text_range": [
+          22,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:00:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125152613541011634"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            },
+            {
+              "end": 21,
+              "id": "2081202468592230400",
+              "start": 12,
+              "username": "Cazima_1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125152613541011634",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124100239489691962",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 @Cazima_1 平安世界之极开不下来😭\n一天之内跑了两个支行成功被严格反诈，现在平安连普卡都不给我下💔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2125153655850692806",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2833,
+          "following_count": 634,
+          "like_count": 4705,
+          "listed_count": 6,
+          "media_count": 245,
+          "tweet_count": 2072
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-10T06:06:58.000Z",
+        "description": "简体 / 繁體 / English | Transgender-friendly | Technology | 🚫 NON-Political 🚫 | Minecraft | Arknights | IdentityV | 精神状态堪忧 | 对大多数人友好 | 梦想是让死者苏生 |",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "bingkler.com",
+                "end": 23,
+                "expanded_url": "http://bingkler.com",
+                "start": 0,
+                "url": "https://t.co/Bmw8qpVcBv"
+              }
+            ]
+          }
+        },
+        "id": "1513035734844059649",
+        "is_identity_verified": false,
+        "location": "ShangHai",
+        "most_recent_tweet_id": "2125152613541011634",
+        "name": "Bingkler",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513035734844059649/1700378423",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1717177890356580352/Fpvn8tR4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 158,
+          "following_count": 704,
+          "like_count": 3799,
+          "listed_count": 0,
+          "media_count": 42,
+          "tweet_count": 542
+        },
+        "url": "https://t.co/Bmw8qpVcBv",
+        "username": "Bingkler",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-26T02:20:40.000Z",
+        "description": "推特新人(?) § 似乎不介意任何话题 § 淳朴善良不troll § 好想吃氯硝西泮(?) §🌹 § 头像偷的 @susudust",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 56,
+                "username": "susudust"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/cazima",
+                "end": 23,
+                "expanded_url": "http://t.me/cazima",
+                "start": 0,
+                "url": "https://t.co/BlYv1qelo8"
+              }
+            ]
+          }
+        },
+        "id": "2081202468592230400",
+        "is_identity_verified": false,
+        "location": "?",
+        "most_recent_tweet_id": "2124399609464144121",
+        "name": "Cazima",
+        "pinned_tweet_id": "2082064650498416695",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081202468592230400/1785169995",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081204773672595456/w7Zk7rtg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 89,
+          "like_count": 1797,
+          "listed_count": 0,
+          "media_count": 12,
+          "tweet_count": 527
+        },
+        "url": "https://t.co/BlYv1qelo8",
+        "username": "Cazima_1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

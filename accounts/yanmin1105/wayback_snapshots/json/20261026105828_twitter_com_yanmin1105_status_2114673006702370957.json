@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114672977728114688",
+        "3_2114672977715597312"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114673006702370957",
+    "created_at": "2026-10-26T10:58:28.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T11:58:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114673006702370957"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/VNoDAs4e1w",
+          "end": 44,
+          "expanded_url": "https://x.com/yanmin1105/status/2114673006702370957/photo/1",
+          "media_key": "3_2114672977728114688",
+          "start": 21,
+          "url": "https://t.co/VNoDAs4e1w"
+        },
+        {
+          "display_url": "pic.x.com/VNoDAs4e1w",
+          "end": 44,
+          "expanded_url": "https://x.com/yanmin1105/status/2114673006702370957/photo/1",
+          "media_key": "3_2114672977715597312",
+          "start": 21,
+          "url": "https://t.co/VNoDAs4e1w"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114673006702370957",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114672977728114688"
+      },
+      {
+        "media_key": "3_2114672977715597312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "信银国际二卡已寄达并点亮\n成功在京东绑定 https://t.co/VNoDAs4e1w"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114672977728114688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjT3oWaEAA3IM8.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114672977715597312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVjT3oTbEAAkZPs.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114672977728114688",
+            "3_2114672977715597312"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114673006702370957",
+        "created_at": "2026-10-26T10:58:28.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T11:58:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114673006702370957"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VNoDAs4e1w",
+              "end": 44,
+              "expanded_url": "https://x.com/yanmin1105/status/2114673006702370957/photo/1",
+              "media_key": "3_2114672977728114688",
+              "start": 21,
+              "url": "https://t.co/VNoDAs4e1w"
+            },
+            {
+              "display_url": "pic.x.com/VNoDAs4e1w",
+              "end": 44,
+              "expanded_url": "https://x.com/yanmin1105/status/2114673006702370957/photo/1",
+              "media_key": "3_2114672977715597312",
+              "start": 21,
+              "url": "https://t.co/VNoDAs4e1w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114673006702370957",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114672977728114688"
+          },
+          {
+            "media_key": "3_2114672977715597312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "信银国际二卡已寄达并点亮\n成功在京东绑定 https://t.co/VNoDAs4e1w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114673006702370957",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2688,
+          "following_count": 603,
+          "like_count": 4576,
+          "listed_count": 5,
+          "media_count": 224,
+          "tweet_count": 1943
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

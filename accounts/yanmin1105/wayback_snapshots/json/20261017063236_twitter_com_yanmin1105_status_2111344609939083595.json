@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111344238554411008",
+        "3_2111344597251354624"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111344609939083595",
+    "created_at": "2026-10-17T06:32:36.000Z",
+    "display_text_range": [
+      0,
+      164
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T07:31:09.000Z",
+      "edits_remaining": 4,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111344246691443149",
+      "2111344609939083595"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/qKNp8MgRVB",
+          "end": 188,
+          "expanded_url": "https://x.com/yanmin1105/status/2111344609939083595/photo/1",
+          "media_key": "3_2111344238554411008",
+          "start": 165,
+          "url": "https://t.co/qKNp8MgRVB"
+        },
+        {
+          "display_url": "pic.x.com/qKNp8MgRVB",
+          "end": 188,
+          "expanded_url": "https://x.com/yanmin1105/status/2111344609939083595/photo/1",
+          "media_key": "3_2111344597251354624",
+          "start": 165,
+          "url": "https://t.co/qKNp8MgRVB"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111344609939083595",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111344238554411008"
+      },
+      {
+        "media_key": "3_2111344597251354624"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "喜报\n中信银行国际给我下二卡了\n\n这张卡对于+86手机号开户的朋友来说可是好东西，可以直接顶掉老的手机号，将信用卡手机号变成+852\n操作方式:1.打开inmotion动感银行 \n2.不登录，点击右上角横线，在下方找到卡-特选客户信用卡申请 \n3.输入推广码  JDMC1\n4.填写客户资料，手机号输入+852号码\n5.等待批核\n\n10.9申请，10.14收到邮件要求补充地址中英文写法以及有关地址证明，10.17获批\n\n亲测可以将一卡GBA手机号从+86变成+852，且可以绑定在 Nihao China上\n\n特别提示\n「借定唔借，还得到先好借」"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "喜报\n中信银行国际给我下二卡了\n\n这张卡对于+86手机号开户的朋友来说可是好东西，可以直接顶掉老的手机号，将信用卡手机号变成+852\n操作方式:1.打开inmotion动感银行 \n2.不登录，点击右上角横线，在下方找到卡-特选客户信用卡申请 \n3.输入推广码  JDMC1\n4.填写客户资料，手机号输入+852号码\n5.等待批核 https://t.co/qKNp8MgRVB"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111344238554411008",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0AZgmacAAlPRC.jpg",
+        "width": 944
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111344597251354624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU0AuY2bcAAfcE0.jpg",
+        "width": 944
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111344238554411008"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111344246691443149",
+        "created_at": "2026-10-17T06:31:09.000Z",
+        "display_text_range": [
+          0,
+          164
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:31:09.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111344246691443149",
+          "2111344609939083595"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PEbMYvWkv7",
+              "end": 188,
+              "expanded_url": "https://x.com/yanmin1105/status/2111344246691443149/photo/1",
+              "media_key": "3_2111344238554411008",
+              "start": 165,
+              "url": "https://t.co/PEbMYvWkv7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111344246691443149",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111344238554411008"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "喜报\n中信银行国际给我下二卡了\n\n这张卡对于+86手机号开户的朋友来说可是好东西，可以直接顶掉老的手机号，将信用卡手机号变成+852\n操作方式:1.打开inmotion动感银行 \n2.不登录，点击右上角横线，在下方找到卡-特选客户信用卡申请 \n3.输入推广码  JDMC1\n4.填写客户资料，手机号输入+852号码\n5.等待批核\n\n10.9申请，10.14收到邮件要求补充地址中英文写法以及有关地址证明，10.17获批\n\n亲测可以将一卡GBA手机号从+86变成+852，且可以绑定在 Nihao China上\n\n特别提示\n「借定唔借，还得到先好借」"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喜报\n中信银行国际给我下二卡了\n\n这张卡对于+86手机号开户的朋友来说可是好东西，可以直接顶掉老的手机号，将信用卡手机号变成+852\n操作方式:1.打开inmotion动感银行 \n2.不登录，点击右上角横线，在下方找到卡-特选客户信用卡申请 \n3.输入推广码  JDMC1\n4.填写客户资料，手机号输入+852号码\n5.等待批核 https://t.co/PEbMYvWkv7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111344238554411008",
+            "3_2111344597251354624"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111344609939083595",
+        "created_at": "2026-10-17T06:32:36.000Z",
+        "display_text_range": [
+          0,
+          164
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T07:31:09.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111344246691443149",
+          "2111344609939083595"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qKNp8MgRVB",
+              "end": 188,
+              "expanded_url": "https://x.com/yanmin1105/status/2111344609939083595/photo/1",
+              "media_key": "3_2111344238554411008",
+              "start": 165,
+              "url": "https://t.co/qKNp8MgRVB"
+            },
+            {
+              "display_url": "pic.x.com/qKNp8MgRVB",
+              "end": 188,
+              "expanded_url": "https://x.com/yanmin1105/status/2111344609939083595/photo/1",
+              "media_key": "3_2111344597251354624",
+              "start": 165,
+              "url": "https://t.co/qKNp8MgRVB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111344609939083595",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111344238554411008"
+          },
+          {
+            "media_key": "3_2111344597251354624"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "喜报\n中信银行国际给我下二卡了\n\n这张卡对于+86手机号开户的朋友来说可是好东西，可以直接顶掉老的手机号，将信用卡手机号变成+852\n操作方式:1.打开inmotion动感银行 \n2.不登录，点击右上角横线，在下方找到卡-特选客户信用卡申请 \n3.输入推广码  JDMC1\n4.填写客户资料，手机号输入+852号码\n5.等待批核\n\n10.9申请，10.14收到邮件要求补充地址中英文写法以及有关地址证明，10.17获批\n\n亲测可以将一卡GBA手机号从+86变成+852，且可以绑定在 Nihao China上\n\n特别提示\n「借定唔借，还得到先好借」"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喜报\n中信银行国际给我下二卡了\n\n这张卡对于+86手机号开户的朋友来说可是好东西，可以直接顶掉老的手机号，将信用卡手机号变成+852\n操作方式:1.打开inmotion动感银行 \n2.不登录，点击右上角横线，在下方找到卡-特选客户信用卡申请 \n3.输入推广码  JDMC1\n4.填写客户资料，手机号输入+852号码\n5.等待批核 https://t.co/qKNp8MgRVB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2111344609939083595",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2614,
+          "following_count": 597,
+          "like_count": 4547,
+          "listed_count": 6,
+          "media_count": 216,
+          "tweet_count": 1902
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

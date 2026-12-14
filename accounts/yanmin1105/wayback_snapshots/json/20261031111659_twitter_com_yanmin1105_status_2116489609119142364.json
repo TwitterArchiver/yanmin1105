@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116489594149740544"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2116488607204884886",
+    "created_at": "2026-10-31T11:16:59.000Z",
+    "display_text_range": [
+      17,
+      55
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T12:16:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116489609119142364"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1869440990970556416",
+          "start": 0,
+          "username": "SnowfairySerina"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GrtoF8Zumc",
+          "end": 79,
+          "expanded_url": "https://x.com/yanmin1105/status/2116489609119142364/photo/1",
+          "media_key": "3_2116489594149740544",
+          "start": 56,
+          "url": "https://t.co/GrtoF8Zumc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116489609119142364",
+    "in_reply_to_user_id": "1869440990970556416",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116489594149740544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116488607204884886",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@SnowfairySerina 62889VND≈16.2CNY\n这是天津的药品价，36mg的每t32.22 https://t.co/GrtoF8Zumc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116489594149740544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV9IEn4bIAAHRkZ.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116489594149740544"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2116488607204884886",
+        "created_at": "2026-10-31T11:16:59.000Z",
+        "display_text_range": [
+          17,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:16:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116489609119142364"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1869440990970556416",
+              "start": 0,
+              "username": "SnowfairySerina"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GrtoF8Zumc",
+              "end": 79,
+              "expanded_url": "https://x.com/yanmin1105/status/2116489609119142364/photo/1",
+              "media_key": "3_2116489594149740544",
+              "start": 56,
+              "url": "https://t.co/GrtoF8Zumc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116489609119142364",
+        "in_reply_to_user_id": "1869440990970556416",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116489594149740544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116488607204884886",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SnowfairySerina 62889VND≈16.2CNY\n这是天津的药品价，36mg的每t32.22 https://t.co/GrtoF8Zumc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1869440990970556416",
+        "conversation_id": "2116488607204884886",
+        "created_at": "2026-10-31T11:13:01.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T12:13:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116488607204884886"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116488607204884886",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "建议好好了解一下FV Hospital和Vinmec这类医院，普通看病的各种费用就算全自费也只是泰国同级别医院的一半。我带猫咪球去开专注达，一颗36mg的价格是62889越南盾，加上不需要预约当场看诊的费用，每天36mg两个月药费也就是$250美元不到。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2116489609119142364",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2778,
+          "following_count": 607,
+          "like_count": 4613,
+          "listed_count": 5,
+          "media_count": 232,
+          "tweet_count": 1991
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-18T17:54:48.000Z",
+        "description": "入门数字游民||自我认同：0kg 波长575nm 量子相干度为1 穿透率无限//永恒旅伴@eztakesin",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 54,
+                "start": 44,
+                "username": "eztakesin"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/novel/show.php…",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/novel/show.php?id=25860609",
+                "start": 0,
+                "url": "https://t.co/3DFuJVsHdD"
+              }
+            ]
+          }
+        },
+        "id": "1869440990970556416",
+        "is_identity_verified": false,
+        "location": "摄平星系 星空合众国 云屏樱花/鸢尾林间的灯光里",
+        "most_recent_tweet_id": "2116488607204884886",
+        "name": "✨🌈摇光星辰⭐深空金芒🏳️‍⚧️✨",
+        "pinned_tweet_id": "2115931905208315975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1869440990970556416/1789746510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095232250095050752/vURsE0nl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1208,
+          "following_count": 1221,
+          "like_count": 4837,
+          "listed_count": 5,
+          "media_count": 915,
+          "tweet_count": 7085
+        },
+        "url": "https://t.co/3DFuJVsHdD",
+        "username": "SnowfairySerina",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

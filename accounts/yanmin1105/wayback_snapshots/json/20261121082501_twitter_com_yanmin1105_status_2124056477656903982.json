@@ -1,0 +1,440 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124056391988203520",
+        "3_2124056391942082560",
+        "3_2124056392139173888",
+        "3_2124056391946321920"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+          "id": "1557697333571112960",
+          "name": "Technology Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "10041437724",
+          "name": "Apple - Apple Pay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10026364281",
+          "name": "Apple"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1237094778463858688",
+          "name": "Fintech"
+        }
+      }
+    ],
+    "conversation_id": "2124056477656903982",
+    "created_at": "2026-11-21T08:25:01.000Z",
+    "display_text_range": [
+      0,
+      103
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T09:25:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124056477656903982"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/LWHItOjMTQ",
+          "end": 127,
+          "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/1",
+          "media_key": "3_2124056391988203520",
+          "start": 104,
+          "url": "https://t.co/LWHItOjMTQ"
+        },
+        {
+          "display_url": "pic.x.com/LWHItOjMTQ",
+          "end": 127,
+          "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/2",
+          "media_key": "3_2124056391942082560",
+          "start": 104,
+          "url": "https://t.co/LWHItOjMTQ"
+        },
+        {
+          "display_url": "pic.x.com/LWHItOjMTQ",
+          "end": 127,
+          "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/3",
+          "media_key": "3_2124056392139173888",
+          "start": 104,
+          "url": "https://t.co/LWHItOjMTQ"
+        },
+        {
+          "display_url": "pic.x.com/LWHItOjMTQ",
+          "end": 127,
+          "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/4",
+          "media_key": "3_2124056391946321920",
+          "start": 104,
+          "url": "https://t.co/LWHItOjMTQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124056477656903982",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124056391988203520"
+      },
+      {
+        "media_key": "3_2124056391942082560"
+      },
+      {
+        "media_key": "3_2124056392139173888"
+      },
+      {
+        "media_key": "3_2124056391946321920"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "浦发银行信用卡\n\n万事达无价世界卡&amp;City Walk主题信用卡喜乐天津\n好好的卡面，一个往上面乱加东西，整得跟广告墙一天，另一个直接同步不了卡面\n\n总结:设计很好，Apple Pay卡面完全不适配 https://t.co/LWHItOjMTQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1538,
+        "media_key": "3_2124056391988203520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoqCOda0AADPaa.jpg",
+        "width": 2048
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124056391942082560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoqCOSbEAA77BB.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124056392139173888",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoqCPBacAAoFCT.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2124056391946321920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXoqCOTbwAA1s3Z.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124056391988203520",
+            "3_2124056391942082560",
+            "3_2124056392139173888",
+            "3_2124056391946321920"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10041437724",
+              "name": "Apple - Apple Pay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1237094778463858688",
+              "name": "Fintech"
+            }
+          }
+        ],
+        "conversation_id": "2124056477656903982",
+        "created_at": "2026-11-21T08:25:01.000Z",
+        "display_text_range": [
+          0,
+          103
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T09:25:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124056477656903982"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LWHItOjMTQ",
+              "end": 127,
+              "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/1",
+              "media_key": "3_2124056391988203520",
+              "start": 104,
+              "url": "https://t.co/LWHItOjMTQ"
+            },
+            {
+              "display_url": "pic.x.com/LWHItOjMTQ",
+              "end": 127,
+              "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/2",
+              "media_key": "3_2124056391942082560",
+              "start": 104,
+              "url": "https://t.co/LWHItOjMTQ"
+            },
+            {
+              "display_url": "pic.x.com/LWHItOjMTQ",
+              "end": 127,
+              "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/3",
+              "media_key": "3_2124056392139173888",
+              "start": 104,
+              "url": "https://t.co/LWHItOjMTQ"
+            },
+            {
+              "display_url": "pic.x.com/LWHItOjMTQ",
+              "end": 127,
+              "expanded_url": "https://x.com/yanmin1105/status/2124056477656903982/photo/4",
+              "media_key": "3_2124056391946321920",
+              "start": 104,
+              "url": "https://t.co/LWHItOjMTQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124056477656903982",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124056391988203520"
+          },
+          {
+            "media_key": "3_2124056391942082560"
+          },
+          {
+            "media_key": "3_2124056392139173888"
+          },
+          {
+            "media_key": "3_2124056391946321920"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "浦发银行信用卡\n\n万事达无价世界卡&amp;City Walk主题信用卡喜乐天津\n好好的卡面，一个往上面乱加东西，整得跟广告墙一天，另一个直接同步不了卡面\n\n总结:设计很好，Apple Pay卡面完全不适配 https://t.co/LWHItOjMTQ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2124056477656903982",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2833,
+          "following_count": 632,
+          "like_count": 4692,
+          "listed_count": 6,
+          "media_count": 245,
+          "tweet_count": 2060
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

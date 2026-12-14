@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2125578341583634555",
+    "created_at": "2026-11-27T08:53:14.000Z",
+    "display_text_range": [
+      13,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:53:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126237902648787042"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2065754311175319552",
+          "start": 0,
+          "username": "linjulipmxz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126237902648787042",
+    "in_reply_to_user_id": "2065754311175319552",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125602531409858661",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@linjulipmxz 不达标卓越也可以申请，只要客户的账户类型是卓越或更高就行"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2125578341583634555",
+        "created_at": "2026-11-27T08:53:14.000Z",
+        "display_text_range": [
+          13,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:53:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126237902648787042"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2065754311175319552",
+              "start": 0,
+              "username": "linjulipmxz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126237902648787042",
+        "in_reply_to_user_id": "2065754311175319552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125602531409858661",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@linjulipmxz 不达标卓越也可以申请，只要客户的账户类型是卓越或更高就行"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065754311175319552",
+        "conversation_id": "2125578341583634555",
+        "created_at": "2026-11-25T14:48:29.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T15:48:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125602531409858661"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1904539885769457665",
+              "start": 0,
+              "username": "yanmin1105"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125602531409858661",
+        "in_reply_to_user_id": "1904539885769457665",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 163,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125578341583634555",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yanmin1105 要入50W吗？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2126237902648787042",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2834,
+          "following_count": 637,
+          "like_count": 4701,
+          "listed_count": 6,
+          "media_count": 247,
+          "tweet_count": 2080
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-13T11:15:01.000Z",
+        "description": "一个喜欢折腾数字世界的普通人。\nAI 学习｜数字生活｜互联网观察\n\n不装专家，不制造焦虑。\n\n分享有趣的事，记录真实生活，偶尔整点活。\n\n你只管往前走，同路人自然会出现。",
+        "id": "2065754311175319552",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126237915789558186",
+        "name": "林距离",
+        "pinned_tweet_id": "2124536080007602602",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065754311175319552/1789630187",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098651475224432640/1u7URWE3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1154,
+          "following_count": 1294,
+          "like_count": 278,
+          "listed_count": 0,
+          "media_count": 92,
+          "tweet_count": 925
+        },
+        "url": "",
+        "username": "linjulipmxz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

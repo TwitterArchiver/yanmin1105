@@ -1,0 +1,192 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116005945415446528",
+        "3_2116005945428099072"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2116005968849047950",
+    "created_at": "2026-10-30T03:15:11.000Z",
+    "display_text_range": [
+      0,
+      108
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-30T04:15:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116005968849047950"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/96LTakPnAJ",
+          "end": 132,
+          "expanded_url": "https://x.com/yanmin1105/status/2116005968849047950/photo/1",
+          "media_key": "3_2116005945415446528",
+          "start": 109,
+          "url": "https://t.co/96LTakPnAJ"
+        },
+        {
+          "display_url": "pic.x.com/96LTakPnAJ",
+          "end": 132,
+          "expanded_url": "https://x.com/yanmin1105/status/2116005968849047950/photo/1",
+          "media_key": "3_2116005945428099072",
+          "start": 109,
+          "url": "https://t.co/96LTakPnAJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116005968849047950",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116005945415446528"
+      },
+      {
+        "media_key": "3_2116005945428099072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "通告\n\nCTHK发布运营商公告\n大湾区蓝卡（香港）可转为esim\n但仅可在门市办理\n\n销售大湾区蓝卡实体卡（老版本，内地可激活）\n无包装 137CNY/张\n有包装 155CNY/张\n最晚激活时间 2028.12.31 https://t.co/96LTakPnAJ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116005945415446528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2QMj8aMAAFo_k.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116005945428099072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2QMj_bQAAYJhj.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116005945415446528",
+            "3_2116005945428099072"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2116005968849047950",
+        "created_at": "2026-10-30T03:15:11.000Z",
+        "display_text_range": [
+          0,
+          108
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T04:15:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116005968849047950"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/96LTakPnAJ",
+              "end": 132,
+              "expanded_url": "https://x.com/yanmin1105/status/2116005968849047950/photo/1",
+              "media_key": "3_2116005945415446528",
+              "start": 109,
+              "url": "https://t.co/96LTakPnAJ"
+            },
+            {
+              "display_url": "pic.x.com/96LTakPnAJ",
+              "end": 132,
+              "expanded_url": "https://x.com/yanmin1105/status/2116005968849047950/photo/1",
+              "media_key": "3_2116005945428099072",
+              "start": 109,
+              "url": "https://t.co/96LTakPnAJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116005968849047950",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116005945415446528"
+          },
+          {
+            "media_key": "3_2116005945428099072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "通告\n\nCTHK发布运营商公告\n大湾区蓝卡（香港）可转为esim\n但仅可在门市办理\n\n销售大湾区蓝卡实体卡（老版本，内地可激活）\n无包装 137CNY/张\n有包装 155CNY/张\n最晚激活时间 2028.12.31 https://t.co/96LTakPnAJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2116005968849047950",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2770,
+          "following_count": 606,
+          "like_count": 4596,
+          "listed_count": 5,
+          "media_count": 230,
+          "tweet_count": 1983
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2119413011115102423",
+    "created_at": "2026-11-08T12:53:33.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T13:53:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119413011115102423"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1878441068649426944",
+          "start": 3,
+          "username": "xian_zi17640"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119413011115102423",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119213450350190817",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xian_zi17640: 立冬了男生很加分的十种行为\n1.突然发勃起唧唧照\n2.偷偷发勃起唧唧照\n3.莫名发勃起唧唧照\n4.立马发勃起唧唧照\n5.猛然发勃起唧唧照\n6.直接发勃起唧唧照\n7.蓦然发勃起唧唧照\n8.戛然发勃起唧唧照\n9.忽然发勃起唧唧照\n10.无偿发勃起…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2119413011115102423",
+        "created_at": "2026-11-08T12:53:33.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T13:53:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119413011115102423"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1878441068649426944",
+              "start": 3,
+              "username": "xian_zi17640"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119413011115102423",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119213450350190817",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xian_zi17640: 立冬了男生很加分的十种行为\n1.突然发勃起唧唧照\n2.偷偷发勃起唧唧照\n3.莫名发勃起唧唧照\n4.立马发勃起唧唧照\n5.猛然发勃起唧唧照\n6.直接发勃起唧唧照\n7.蓦然发勃起唧唧照\n8.戛然发勃起唧唧照\n9.忽然发勃起唧唧照\n10.无偿发勃起…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878441068649426944",
+        "conversation_id": "2119213450350190817",
+        "created_at": "2026-11-07T23:40:34.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T00:40:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119213450350190817"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119213450350190817",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 40,
+          "impression_count": 22167,
+          "like_count": 302,
+          "quote_count": 2,
+          "reply_count": 28,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "立冬了男生很加分的十种行为\n1.突然发勃起唧唧照\n2.偷偷发勃起唧唧照\n3.莫名发勃起唧唧照\n4.立马发勃起唧唧照\n5.猛然发勃起唧唧照\n6.直接发勃起唧唧照\n7.蓦然发勃起唧唧照\n8.戛然发勃起唧唧照\n9.忽然发勃起唧唧照\n10.无偿发勃起唧唧照"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2119413011115102423",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2794,
+          "following_count": 624,
+          "like_count": 4657,
+          "listed_count": 5,
+          "media_count": 237,
+          "tweet_count": 2025
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-12T13:57:19.000Z",
+        "description": "一个跨还很悲苦的咪/173 59大药娘/生产日期2011.12.09/HRT2026.7.25/https://t.co/DLilEeDuh4好哥哥@LinQi_AWA/姐姐 @CAgf0p @nekotanko_shiro/弟弟？/涩妹妹@littletaomiao/怕疼/小洁癖",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 84,
+                "start": 74,
+                "username": "LinQi_AWA"
+              },
+              {
+                "end": 95,
+                "start": 88,
+                "username": "CAgf0p"
+              },
+              {
+                "end": 112,
+                "start": 96,
+                "username": "nekotanko_shiro"
+              },
+              {
+                "end": 134,
+                "start": 120,
+                "username": "littletaomiao"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/huimi2/",
+                "end": 71,
+                "expanded_url": "https://ngl.link/huimi2/",
+                "start": 48,
+                "url": "https://t.co/DLilEeDuh4"
+              }
+            ]
+          }
+        },
+        "id": "1878441068649426944",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119393109541085598",
+        "name": "huizxlkファイ🏳️‍⚧️",
+        "pinned_tweet_id": "2111493098329223640",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878441068649426944/1779914618",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041259774965395456/QJN4Ra5X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 1065,
+          "like_count": 5913,
+          "listed_count": 2,
+          "media_count": 1770,
+          "tweet_count": 5382
+        },
+        "url": "",
+        "username": "xian_zi17640",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

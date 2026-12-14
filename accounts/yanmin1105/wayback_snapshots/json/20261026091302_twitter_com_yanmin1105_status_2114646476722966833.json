@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114646453775945728",
+        "3_2114646453788536832"
+      ]
+    },
+    "author_id": "1904539885769457665",
+    "conversation_id": "2114574777675591838",
+    "created_at": "2026-10-26T09:13:02.000Z",
+    "display_text_range": [
+      29,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T10:13:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114646476722966833"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1362636470079528967",
+          "start": 0,
+          "username": "Sizhe_bitcat"
+        },
+        {
+          "end": 28,
+          "id": "2034172652093583360",
+          "start": 14,
+          "username": "mediastorm_en"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/52MujB0UYe",
+          "end": 67,
+          "expanded_url": "https://x.com/yanmin1105/status/2114646476722966833/photo/1",
+          "media_key": "3_2114646453775945728",
+          "start": 44,
+          "url": "https://t.co/52MujB0UYe"
+        },
+        {
+          "display_url": "pic.x.com/52MujB0UYe",
+          "end": 67,
+          "expanded_url": "https://x.com/yanmin1105/status/2114646476722966833/photo/1",
+          "media_key": "3_2114646453788536832",
+          "start": 44,
+          "url": "https://t.co/52MujB0UYe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114646476722966833",
+    "in_reply_to_user_id": "1362636470079528967",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2114646453775945728"
+      },
+      {
+        "media_key": "3_2114646453788536832"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114574777675591838",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Sizhe_bitcat @mediastorm_en 葵老师已经7000多fo了哦 https://t.co/52MujB0UYe"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114646453775945728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVi7vu7a0AAeKp_.jpg",
+        "width": 945
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2114646453788536832",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVi7vu-a8AAsgJP.jpg",
+        "width": 945
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114646453775945728",
+            "3_2114646453788536832"
+          ]
+        },
+        "author_id": "1904539885769457665",
+        "conversation_id": "2114574777675591838",
+        "created_at": "2026-10-26T09:13:02.000Z",
+        "display_text_range": [
+          29,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T10:13:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114646476722966833"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1362636470079528967",
+              "start": 0,
+              "username": "Sizhe_bitcat"
+            },
+            {
+              "end": 28,
+              "id": "2034172652093583360",
+              "start": 14,
+              "username": "mediastorm_en"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/52MujB0UYe",
+              "end": 67,
+              "expanded_url": "https://x.com/yanmin1105/status/2114646476722966833/photo/1",
+              "media_key": "3_2114646453775945728",
+              "start": 44,
+              "url": "https://t.co/52MujB0UYe"
+            },
+            {
+              "display_url": "pic.x.com/52MujB0UYe",
+              "end": 67,
+              "expanded_url": "https://x.com/yanmin1105/status/2114646476722966833/photo/1",
+              "media_key": "3_2114646453788536832",
+              "start": 44,
+              "url": "https://t.co/52MujB0UYe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114646476722966833",
+        "in_reply_to_user_id": "1362636470079528967",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2114646453775945728"
+          },
+          {
+            "media_key": "3_2114646453788536832"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114574777675591838",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sizhe_bitcat @mediastorm_en 葵老师已经7000多fo了哦 https://t.co/52MujB0UYe"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1362636470079528967",
+        "conversation_id": "2114574777675591838",
+        "created_at": "2026-10-26T04:28:08.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T05:28:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114574777675591838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 21,
+              "id": "2034172652093583360",
+              "start": 7,
+              "username": "mediastorm_en"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114574777675591838",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 21,
+                "id": "2034172652093583360",
+                "start": 7,
+                "username": "mediastorm_en"
+              }
+            ]
+          },
+          "text": "有大量网友质疑@mediastorm_en 100部苹果手机是假抽，\n\n刚才我把100位中奖者名单一个一个点开都看了一下，蓝v中奖者只有9位，超过5000粉丝的蓝V中奖只有一位，7000粉丝以上的蓝v一位都没有中奖。\n\n剩下91位中奖者粉丝基本都是个位数跟两位数。\n\n有没有假抽没办法确认，但是目前可以猜到的两种结果，\n\n第一种就是假抽，第二种就是被工作室用批量小号给抽走了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 13031,
+          "like_count": 43,
+          "quote_count": 1,
+          "reply_count": 32,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "有大量网友质疑@mediastorm_en 100部苹果手机是假抽，\n\n刚才我把100位中奖者名单一个一个点开都看了一下，蓝v中奖者只有9位，超过5000粉丝的蓝V中奖只有一位，7000粉丝以上的蓝v一位都没有中奖。\n\n剩下91位中奖者粉丝基本都是个位数跟两位数。\n\n有没有假抽没办法确认，但是目前可以猜到的两种结果，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2114646476722966833",
+        "name": "嫣敏🍥（主页抽奖进行中）",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2685,
+          "following_count": 603,
+          "like_count": 4576,
+          "listed_count": 5,
+          "media_count": 223,
+          "tweet_count": 1942
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-19T05:33:57.000Z",
+        "description": "Web3 冒险家、社会观察家、gamefi 资深玩家，曾经几万爆赚A8,后退圈投资实体基本归零，回归web3再次起航。慢即是快、永不放弃。",
+        "id": "1362636470079528967",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2114641133544595736",
+        "name": "Sizhe思哲",
+        "pinned_tweet_id": "2009377102483853471",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1362636470079528967/1758919673",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1971676890487496704/LrPYG7lH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73782,
+          "following_count": 18862,
+          "like_count": 30712,
+          "listed_count": 131,
+          "media_count": 627,
+          "tweet_count": 26558
+        },
+        "url": "",
+        "username": "Sizhe_bitcat",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-18T07:43:17.000Z",
+        "description": "Hi I'm Tim—from China with love, chasing crazy adventures to brighten your day!",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@MediaStorm_en",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@MediaStorm_en",
+                "start": 0,
+                "url": "https://t.co/7GZno7twaP"
+              }
+            ]
+          }
+        },
+        "id": "2034172652093583360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114395243990937612",
+        "name": "Tim Pan",
+        "pinned_tweet_id": "2112940762291941794",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2034172652093583360/1792387660",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112053036399112192/w4Gbwc4e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 304582,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 189,
+          "media_count": 6,
+          "tweet_count": 12
+        },
+        "url": "https://t.co/7GZno7twaP",
+        "username": "mediastorm_en",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

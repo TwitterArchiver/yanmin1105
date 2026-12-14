@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1904539885769457665",
+    "conversation_id": "2125051459364655534",
+    "created_at": "2026-11-24T04:31:23.000Z",
+    "display_text_range": [
+      13,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T05:31:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125084841872093356"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1788860050087530496",
+          "start": 0,
+          "username": "iwishuagain"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125084841872093356",
+    "in_reply_to_user_id": "1788860050087530496",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125051459364655534",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@iwishuagain 我真怕这卡断ATM里面"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1395,
+        "media_key": "3_2125051444206444544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2zB41bIAAKJfJ.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1720,
+        "media_key": "3_2125051444210655232",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX2zB42bYAApjGY.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904539885769457665",
+        "conversation_id": "2125051459364655534",
+        "created_at": "2026-11-24T04:31:23.000Z",
+        "display_text_range": [
+          13,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:31:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125084841872093356"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1788860050087530496",
+              "start": 0,
+              "username": "iwishuagain"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125084841872093356",
+        "in_reply_to_user_id": "1788860050087530496",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125051459364655534",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@iwishuagain 我真怕这卡断ATM里面"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125051444206444544",
+            "3_2125051444210655232"
+          ]
+        },
+        "author_id": "1788860050087530496",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2125051459364655534",
+        "created_at": "2026-11-24T02:18:44.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:18:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125051459364655534"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/bOvOEU1DU4",
+              "end": 60,
+              "expanded_url": "https://x.com/iwishuagain/status/2125051459364655534/photo/1",
+              "media_key": "3_2125051444206444544",
+              "start": 37,
+              "url": "https://t.co/bOvOEU1DU4"
+            },
+            {
+              "display_url": "pic.x.com/bOvOEU1DU4",
+              "end": 60,
+              "expanded_url": "https://x.com/iwishuagain/status/2125051459364655534/photo/2",
+              "media_key": "3_2125051444210655232",
+              "start": 37,
+              "url": "https://t.co/bOvOEU1DU4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125051459364655534",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125051444206444544"
+          },
+          {
+            "media_key": "3_2125051444210655232"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1652,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "招商银行上戏联名卡，我愿称之为最有设计感的普卡，不知道的还以为是金属卡😂 https://t.co/bOvOEU1DU4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-25T14:24:49.000Z",
+        "description": "07丨MTF丨ADHD丨家长党，srs准备中丨INFP-T丨天津人丨小八单推丨速速来fo我喵丨已🔪🥚丨不抽烟不喝酒丨家有手台，喜爱出勤丨卡粉丨香港电话卡贩子丨集邮丨天津298信箱丨",
+        "id": "1904539885769457665",
+        "is_identity_verified": false,
+        "location": "P.O.BOX No.298 Tianjin",
+        "most_recent_tweet_id": "2125084841872093356",
+        "name": "嫣敏🍥",
+        "pinned_tweet_id": "2089298737822916975",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1904539885769457665/1743872017",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090496548442632192/xqfOqwcU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2832,
+          "following_count": 634,
+          "like_count": 4702,
+          "listed_count": 6,
+          "media_count": 245,
+          "tweet_count": 2070
+        },
+        "url": "",
+        "username": "yanmin1105",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-10T09:14:14.000Z",
+        "description": "加拿大硕士在读🇨🇳🇨🇦热爱祖国\nDigital nomad 🌍\nBIG FUN of fiat/crypto cards \nstocks · Funds · VPS · AI·Tech",
+        "id": "1788860050087530496",
+        "is_identity_verified": false,
+        "location": "Québec, Canada",
+        "most_recent_tweet_id": "2125084304682397911",
+        "name": "Falitata",
+        "pinned_tweet_id": "2124695906385830184",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788860050087530496/1791647707",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104938622856339456/EGTM2lYO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9486,
+          "following_count": 5167,
+          "like_count": 12273,
+          "listed_count": 13,
+          "media_count": 572,
+          "tweet_count": 9473
+        },
+        "url": "",
+        "username": "iwishuagain",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
